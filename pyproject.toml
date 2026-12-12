@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pcc-js"
+version = "0.1.0a0"
+description = "JavaScript number conversion and UTF-16 string operations in Python"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["pcc_js"]
+
+[project.urls]
+Repository = "https://github.com/allstoalls/pcc-js"
+Issues = "https://github.com/allstoalls/pcc-js/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["/pcc_js", "/README.md", "/LICENSE", "/pyproject.toml", "/translation/*-reference.json", "/tests"]

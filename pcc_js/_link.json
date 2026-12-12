@@ -1,0 +1,694 @@
+{
+  "abi_sha256": "892fa862e13e5240e3cb56f2bdff144f869ca714ae82bfe4e879766f8fbb01af",
+  "boxed_parameters": true,
+  "conditional_roots": false,
+  "package": "pcc_js",
+  "public": {
+    "floorNumber": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s666c6f6f724e756d6265725f333136",
+    "numberRadixText": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s6e756d6265725261646978546578745f333837",
+    "truncNumber": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s7472756e634e756d6265725f323435",
+    "utf16Length": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s75746631364c656e6774685f353238"
+  },
+  "runtime_owner": "pcc_js",
+  "schema": "direct-python-link-v3",
+  "source_declarations": [
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            }
+          ],
+          "result": "Bool"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s66696e6974655f313031",
+      "source_file": "/sources/pcc-js/semantics/number_math.ts",
+      "symbol": "finite_101",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_math_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            }
+          ],
+          "result": {
+            "Float": 64
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s7472756e634e756d6265725f313936",
+      "source_file": "/sources/pcc-js/semantics/number_math.ts",
+      "symbol": "truncNumber_196",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_math_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            }
+          ],
+          "result": {
+            "Float": 64
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s666c6f6f724e756d6265725f333532",
+      "source_file": "/sources/pcc-js/semantics/number_math.ts",
+      "symbol": "floorNumber_352",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_math_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [],
+          "result": "Unit"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s7432705f696e6572745f7374617469635f626f6f747374726170",
+      "source_file": "/sources/pcc-js/semantics/number_math.ts",
+      "symbol": "t2p_inert_static_bootstrap",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_math_ts"
+    },
+    {
+      "kind": {
+        "Global": {
+          "mutable": false,
+          "ty": "String"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s616c7068616265745f333736",
+      "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+      "symbol": "alphabet_376",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_radix_ts"
+    },
+    {
+      "kind": {
+        "Global": {
+          "mutable": false,
+          "ty": {
+            "Float": 64
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s6d696e696d756d5f343330",
+      "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+      "symbol": "minimum_430",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_radix_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            }
+          ],
+          "result": {
+            "Float": 64
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s68616c6653706163696e675f363131",
+      "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+      "symbol": "halfSpacing_611",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_radix_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            },
+            {
+              "Float": 64
+            }
+          ],
+          "result": "String"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s6e756d6265725261646978546578745f383435",
+      "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+      "symbol": "numberRadixText_845",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_radix_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [],
+          "result": "Unit"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s7432705f696e6572745f7374617469635f626f6f747374726170",
+      "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+      "symbol": "t2p_inert_static_bootstrap",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_number_radix_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            "String"
+          ],
+          "result": {
+            "Ref": {
+              "element": {
+                "Vector": {
+                  "Float": 64
+                }
+              },
+              "mutable": true
+            }
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f746578745f756e6974735f7473_s7574663136556e6974735f323539",
+      "source_file": "/sources/pcc-js/semantics/text_units.ts",
+      "symbol": "utf16Units_259",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_text_units_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Ref": {
+                "element": {
+                  "Vector": {
+                    "Float": 64
+                  }
+                },
+                "mutable": true
+              }
+            },
+            {
+              "Float": 64
+            },
+            {
+              "Float": 64
+            }
+          ],
+          "result": "String"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f746578745f756e6974735f7473_s7574663136537472696e675f333435",
+      "source_file": "/sources/pcc-js/semantics/text_units.ts",
+      "symbol": "utf16String_345",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_text_units_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [],
+          "result": "Unit"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f746578745f756e6974735f7473_s7432705f696e6572745f7374617469635f626f6f747374726170",
+      "source_file": "/sources/pcc-js/semantics/text_units.ts",
+      "symbol": "t2p_inert_static_bootstrap",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_text_units_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            }
+          ],
+          "result": {
+            "Float": 64
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s7472756e634e756d6265725f323435",
+      "source_file": "/sources/pcc-js/semantics/index.ts",
+      "symbol": "truncNumber_245",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_index_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            }
+          ],
+          "result": {
+            "Float": 64
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s666c6f6f724e756d6265725f333136",
+      "source_file": "/sources/pcc-js/semantics/index.ts",
+      "symbol": "floorNumber_316",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_index_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            {
+              "Float": 64
+            },
+            {
+              "Float": 64
+            }
+          ],
+          "result": "String"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s6e756d6265725261646978546578745f333837",
+      "source_file": "/sources/pcc-js/semantics/index.ts",
+      "symbol": "numberRadixText_387",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_index_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [
+            "String"
+          ],
+          "result": {
+            "Float": 64
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s75746631364c656e6774685f353238",
+      "source_file": "/sources/pcc-js/semantics/index.ts",
+      "symbol": "utf16Length_528",
+      "type_arguments": [],
+      "unit": "pcc_js_semantics_index_ts"
+    }
+  ],
+  "symbols": [
+    {
+      "python_module": "pcc_js.units.number_math",
+      "python_name": "fn_pcc_js_semantics_number_math_ts_finite_1_41e4d49567",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              }
+            ],
+            "result": "Bool"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s66696e6974655f313031",
+        "source_file": "/sources/pcc-js/semantics/number_math.ts",
+        "symbol": "finite_101",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_math_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_math",
+      "python_name": "fn_pcc_js_semantics_number_math_ts_truncNum_8d949d8573",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              }
+            ],
+            "result": {
+              "Float": 64
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s7472756e634e756d6265725f313936",
+        "source_file": "/sources/pcc-js/semantics/number_math.ts",
+        "symbol": "truncNumber_196",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_math_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_math",
+      "python_name": "fn_pcc_js_semantics_number_math_ts_floorNum_0cb825e969",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              }
+            ],
+            "result": {
+              "Float": 64
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s666c6f6f724e756d6265725f333532",
+        "source_file": "/sources/pcc-js/semantics/number_math.ts",
+        "symbol": "floorNumber_352",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_math_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_math",
+      "python_name": "fn_pcc_js_semantics_number_math_ts_t2p_iner_1e029293b8",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [],
+            "result": "Unit"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f6d6174685f7473_s7432705f696e6572745f7374617469635f626f6f747374726170",
+        "source_file": "/sources/pcc-js/semantics/number_math.ts",
+        "symbol": "t2p_inert_static_bootstrap",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_math_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_radix",
+      "python_name": "global_pcc_js_semantics_number_radix_ts_alphabe_4ea39718ee",
+      "source": {
+        "kind": {
+          "Global": {
+            "mutable": false,
+            "ty": "String"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s616c7068616265745f333736",
+        "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+        "symbol": "alphabet_376",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_radix_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_radix",
+      "python_name": "global_pcc_js_semantics_number_radix_ts_minimum_95cf29ffe3",
+      "source": {
+        "kind": {
+          "Global": {
+            "mutable": false,
+            "ty": {
+              "Float": 64
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s6d696e696d756d5f343330",
+        "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+        "symbol": "minimum_430",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_radix_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_radix",
+      "python_name": "fn_pcc_js_semantics_number_radix_ts_halfSpa_24be06846d",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              }
+            ],
+            "result": {
+              "Float": 64
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s68616c6653706163696e675f363131",
+        "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+        "symbol": "halfSpacing_611",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_radix_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_radix",
+      "python_name": "fn_pcc_js_semantics_number_radix_ts_numberR_cd15c284a2",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              },
+              {
+                "Float": 64
+              }
+            ],
+            "result": "String"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s6e756d6265725261646978546578745f383435",
+        "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+        "symbol": "numberRadixText_845",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_radix_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.number_radix",
+      "python_name": "fn_pcc_js_semantics_number_radix_ts_t2p_ine_fbfce252c5",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [],
+            "result": "Unit"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f6e756d6265725f72616469785f7473_s7432705f696e6572745f7374617469635f626f6f747374726170",
+        "source_file": "/sources/pcc-js/semantics/number_radix.ts",
+        "symbol": "t2p_inert_static_bootstrap",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_number_radix_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.text_units",
+      "python_name": "fn_pcc_js_semantics_text_units_ts_utf16Unit_3c738b4fff",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              "String"
+            ],
+            "result": {
+              "Ref": {
+                "element": {
+                  "Vector": {
+                    "Float": 64
+                  }
+                },
+                "mutable": true
+              }
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f746578745f756e6974735f7473_s7574663136556e6974735f323539",
+        "source_file": "/sources/pcc-js/semantics/text_units.ts",
+        "symbol": "utf16Units_259",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_text_units_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.text_units",
+      "python_name": "fn_pcc_js_semantics_text_units_ts_utf16Stri_642b9d4860",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Ref": {
+                  "element": {
+                    "Vector": {
+                      "Float": 64
+                    }
+                  },
+                  "mutable": true
+                }
+              },
+              {
+                "Float": 64
+              },
+              {
+                "Float": 64
+              }
+            ],
+            "result": "String"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f746578745f756e6974735f7473_s7574663136537472696e675f333435",
+        "source_file": "/sources/pcc-js/semantics/text_units.ts",
+        "symbol": "utf16String_345",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_text_units_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.text_units",
+      "python_name": "fn_pcc_js_semantics_text_units_ts_t2p_inert_875bc42e59",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [],
+            "result": "Unit"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f746578745f756e6974735f7473_s7432705f696e6572745f7374617469635f626f6f747374726170",
+        "source_file": "/sources/pcc-js/semantics/text_units.ts",
+        "symbol": "t2p_inert_static_bootstrap",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_text_units_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.index",
+      "python_name": "fn_pcc_js_semantics_index_ts_truncNumber_24_7c64a504bc",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              }
+            ],
+            "result": {
+              "Float": 64
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s7472756e634e756d6265725f323435",
+        "source_file": "/sources/pcc-js/semantics/index.ts",
+        "symbol": "truncNumber_245",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_index_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.index",
+      "python_name": "fn_pcc_js_semantics_index_ts_floorNumber_31_1520a25f03",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              }
+            ],
+            "result": {
+              "Float": 64
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s666c6f6f724e756d6265725f333136",
+        "source_file": "/sources/pcc-js/semantics/index.ts",
+        "symbol": "floorNumber_316",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_index_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.index",
+      "python_name": "fn_pcc_js_semantics_index_ts_numberRadixTex_31ba7c5829",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              {
+                "Float": 64
+              },
+              {
+                "Float": 64
+              }
+            ],
+            "result": "String"
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s6e756d6265725261646978546578745f333837",
+        "source_file": "/sources/pcc-js/semantics/index.ts",
+        "symbol": "numberRadixText_387",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_index_ts"
+      }
+    },
+    {
+      "python_module": "pcc_js.units.index",
+      "python_name": "fn_pcc_js_semantics_index_ts_utf16Length_52_f26ddfa153",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [
+              "String"
+            ],
+            "result": {
+              "Float": 64
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7063635f6a735f73656d616e746963735f696e6465785f7473_s75746631364c656e6774685f353238",
+        "source_file": "/sources/pcc-js/semantics/index.ts",
+        "symbol": "utf16Length_528",
+        "type_arguments": [],
+        "unit": "pcc_js_semantics_index_ts"
+      }
+    }
+  ]
+}
