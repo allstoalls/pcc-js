@@ -590,6 +590,10 @@ def _leave(code):
     except (OSError, ValueError):
         code = code or 120
     os._exit(code or 0)
+
+_Heap.stack_roots = True
+_Heap.least_growth = 65536
+# Direct value parameters: bc558c77c9611a5d983a15f273723321f2fc2a2c7a83c2de3a922dd23e300343
 """Native text primitives over scalar values; shared by both Python emitters."""
 import math as _t2p_math
 import decimal as _t2p_decimal
@@ -4622,4 +4626,4 @@ class _Context:
 
 _default_context = _Context()
 
-_DIRECT_ABI = "f2d722fc89988ee27c27558fe65b90a7d12217631a10d3042cbe4d2570644c0b"
+_DIRECT_ABI = "89189211f6cfc8a378b4bb91fd0e5a566a1bcbb5d1df9c837d85a5c50718aa73"
