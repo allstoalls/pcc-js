@@ -5,9 +5,9 @@ import sys
 
 from pcc_js.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_js.runtime import _values as _storage
-def fn_t2p_rt_text_units_ts_utf16Units_259____d78b651a03(state, local_t2p_l3569_ec4e60a7e1_0):
+def fn_t2p_rt_text_units_ts_utf16Units_259____d78b651a03(state, local_t2p_l5180_e55b4cdb89_0):
     "Generated function: fn_t2p_rt_text_units_ts_utf16Units_259____d78b651a03"
-    with state._heap.frame(state, (local_t2p_l3569_ec4e60a7e1_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l5180_e55b4cdb89_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
@@ -15,18 +15,18 @@ def fn_t2p_rt_text_units_ts_utf16Units_259____d78b651a03(state, local_t2p_l3569_
             try:
                 with _roots.heap.scope_context:
                     try:
-                        value_2 = local_t2p_l3569_ec4e60a7e1_0.get()
+                        value_2 = local_t2p_l5180_e55b4cdb89_0.get()
                         value_3 = value_2.encode('utf-16-le')
                         def value_4(raw):
                             return _Vector([_Cell(float((raw[i] | (raw[i + 1] << 8)))) for i in range(0, len(raw), 2)], len(raw) // 2)
                         value_5 = value_4(value_3)
-                        local_t2p_l3570_2af2e6821a_5 = _roots.bind(_Cell(value_5))
+                        local_t2p_l5181_0683362c14_5 = _roots.bind(_Cell(value_5))
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
-                    value_7 = _roots.keep(local_t2p_l3570_2af2e6821a_5)
+                    value_7 = _roots.keep(local_t2p_l5181_0683362c14_5)
                     value_8 = value_7
                 _roots.operands[0].append(value_8)
                 return value_8
@@ -57,21 +57,21 @@ def fn_t2p_rt_text_units_ts_utf16Units_259____d78b651a03(state, local_t2p_l3569_
         except _Return as returned:
             return returned.value
 
-def fn_t2p_rt_text_units_ts_utf16String_345____58710a00e5(state, local_t2p_l3571_8576c99ce4_0, local_t2p_l3572_054189089b_1, local_t2p_l3573_88326ceb44_2) -> str:
+def fn_t2p_rt_text_units_ts_utf16String_345____58710a00e5(state, local_t2p_l5182_a82fb0a9d1_0, local_t2p_l5183_cda5a57b8d_1, local_t2p_l5184_68b45f0c4e_2) -> str:
     "Generated function: fn_t2p_rt_text_units_ts_utf16String_345____58710a00e5"
-    with state._heap.frame(state, (local_t2p_l3571_8576c99ce4_0, local_t2p_l3572_054189089b_1, local_t2p_l3573_88326ceb44_2,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l5182_a82fb0a9d1_0, local_t2p_l5183_cda5a57b8d_1, local_t2p_l5184_68b45f0c4e_2,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_4 = local_t2p_l3571_8576c99ce4_0.get()
+                value_4 = local_t2p_l5182_a82fb0a9d1_0.get()
                 _stmt_stack[-1].append(value_4)
                 if value_4 is None:
                     raise PortableFault(1, None)
                 value_5 = value_4.get()
                 _stmt_stack[-1].append(value_5)
-                value_6 = local_t2p_l3572_054189089b_1.get()
+                value_6 = local_t2p_l5183_cda5a57b8d_1.get()
                 value_7 = value_6
                 if math.isnan(value_7):
                     value_7 = 0
@@ -80,7 +80,7 @@ def fn_t2p_rt_text_units_ts_utf16String_345____58710a00e5(state, local_t2p_l3571
                 else:
                     value_7 = int(value_7)
                 value_8 = int(value_7) & ((1 << 64) - 1)
-                value_9 = local_t2p_l3573_88326ceb44_2.get()
+                value_9 = local_t2p_l5184_68b45f0c4e_2.get()
                 value_10 = value_9
                 if math.isnan(value_10):
                     value_10 = 0

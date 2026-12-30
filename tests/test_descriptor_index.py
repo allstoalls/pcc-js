@@ -12,7 +12,7 @@ def symbols():
     entries = json.loads((Path(runtime.__file__).parent / "_source_map.json").read_bytes())
     required = {"jsHasProperty", "jsObjectPrototype", "jsGetProperty", "arrayIndex",
                 "jsArg", "jsTruthy", "jsToOwnKey", "JsArrayShape", "jsIsCallable", "JsValue", "JsObject", "JsSymbol", "Property", "PropertyIndex",
-                "Entries", "entryIndex", "jsStrictEqual", "jsSameValueZero", "jsSameValue",
+                "Entries", "EntryIndex", "entryIndex", "jsStrictEqual", "jsSameValueZero", "jsSameValue",
                 "jsDefine", "defineData", "jsGet", "jsHasOwnPropertyKey",
                 "Internal", "jsInstallNativeProperties", "findOwnKey", "jsGetPropertyFrom", "defineDataKey",
                 "jsDelete", "jsDeletePropertyMode", "jsReplaceProperties", "defineAccessorKey"}
@@ -26,6 +26,8 @@ def symbols():
 
 core = symbols()
 Value = core["JsValue"]
+UTF16, SYMBOL, OBJECT, BIGINT = 5, 6, 7, 8
+INTERNAL, EXTENSIBLE, BOUNDARY, BLOCKED_NAMES = 6, 9, 11, 12
 
 
 def string(text):
@@ -34,7 +36,7 @@ def string(text):
 
 def symbol():
     # Distinct identities intentionally have the same spelling and hash.
-    return Value(5, (_Cell(core["JsSymbol"](True, "same", 7.0, False)),))
+    return Value(SYMBOL, (_Cell(core["JsSymbol"](True, "same", 7.0, False)),))
 
 
 def vector(items):
@@ -43,7 +45,7 @@ def vector(items):
 
 def receiver():
     return _Cell(core["JsObject"](Value(1, ()), "", "", vector([]),
-                                  core["PropertyIndex"](0, ()), core["Internal"](0, ()),
+                                  core["PropertyIndex"](0, ()), 0.0, core["Internal"](0, ()),
                                   Value(0, ()), "", True, False, "", vector([]), vector([])))
 
 
@@ -56,14 +58,14 @@ class DescriptorLookup(unittest.TestCase):
     def setUp(self):
         self.context = _Context(False)
         self.obj = receiver()
-        self.target = Value(6, (self.obj,))
+        self.target = Value(OBJECT, (self.obj,))
 
     def call(self, name, *args):
         return core[name](self.context, *(_Cell(item) for item in args))
 
     def test_live_inherited_read_and_presence(self):
         proto = receiver()
-        self.obj.get()._write(0, Value(6, (proto,)))
+        self.obj.get()._write(0, Value(OBJECT, (proto,)))
         for slots in ([], [descriptor(string("x"), 3)], [descriptor(string("x"), 7)], []):
             self.call("jsReplaceProperties", proto, vector(slots))
             for force in (False, True):
@@ -88,7 +90,8 @@ class DescriptorLookup(unittest.TestCase):
             self.assertEqual(fast, self.call("arrayIndex", text), text)
         for value in (Value(0, ()), Value(1, ()), Value(2, (False,)), Value(2, (True,)),
                       Value(3, (float("nan"),)), Value(3, (-0.0,)), Value(3, (2.0,)),
-                      string(""), string("0"), symbol(), self.target):
+                      string(""), string("0"), symbol(), self.target,
+                      Value(UTF16, ("d800",)), Value(BIGINT, ("0",)), Value(BIGINT, ("12",))):
             self.context._heap.force_collection = False
             fast = self.call("jsTruthy", value)
             self.context._heap.force_collection = True
@@ -107,12 +110,12 @@ class DescriptorLookup(unittest.TestCase):
     def test_holes_inherit_while_length_and_elements_stay_live(self):
         proto = receiver()
         self.call("jsReplaceProperties", proto, vector([descriptor(string("1"), 91)]))
-        self.obj.get()._write(0, Value(6, (proto,)))
+        self.obj.get()._write(0, Value(OBJECT, (proto,)))
         shape = _Cell(core["JsArrayShape"](3.0, False, False, False, True))
         flags = vector([True, False])
         elements = vector([string("zero"), string("one")])
         internal = core["Internal"](3, (elements, flags, shape))
-        self.obj.get()._write(5, internal)
+        self.obj.get()._write(INTERNAL, internal)
         for force in (False, True):
             self.context._heap.force_collection = force
             flags.get().cells[1].value = False
@@ -130,7 +133,7 @@ class DescriptorLookup(unittest.TestCase):
 
     def test_callable_object_has_live_data_without_calling_it(self):
         internal = core["Internal"](8, ("callable",))
-        self.obj.get()._write(5, internal)
+        self.obj.get()._write(INTERNAL, internal)
         for force in (False, True):
             self.context._heap.force_collection = force
             self.assertTrue(self.call("jsIsCallable", self.target))
@@ -211,13 +214,13 @@ class DescriptorLookup(unittest.TestCase):
     def test_definition_checks_boundaries_and_keeps_descriptor_flags(self):
         key = string("x")
         self.call("defineDataKey", self.obj, key, string("first"), False, True, False)
-        self.obj.get()._write(8, False)
+        self.obj.get()._write(EXTENSIBLE, False)
         self.call("defineDataKey", self.obj, key, string("second"), True, False, True)
         self.assertEqual(self.get(key)._read(0), "second")
         record = self.obj.get()._read(3).get().cells[0].get().get()
         self.assertEqual([record._read(i) for i in range(5, 8)], [True, False, True])
-        self.obj.get()._write(10, "fixture")
-        self.obj.get()._write(11, vector(["x"]))
+        self.obj.get()._write(BOUNDARY, "fixture")
+        self.obj.get()._write(BLOCKED_NAMES, vector(["x"]))
         with self.assertRaises(PortableFault):
             self.call("defineDataKey", self.obj, key, string("blocked"), True, True, True)
         self.assertEqual(record._read(1)._read(0), "second")
@@ -229,8 +232,8 @@ class DescriptorLookup(unittest.TestCase):
         self.assertEqual(self.slot(string("absent")), -1)
         with self.assertRaises(PortableFault):
             self.slot(Value(3, (1.0,)))
-        self.obj.get()._write(10, "restricted")
-        self.obj.get()._write(11, vector(["field"]))
+        self.obj.get()._write(BOUNDARY, "restricted")
+        self.obj.get()._write(BLOCKED_NAMES, vector(["field"]))
         with self.assertRaises(PortableFault):
             self.slot(key)
 
@@ -238,7 +241,7 @@ class DescriptorLookup(unittest.TestCase):
         def exercise(force):
             self.context._heap.force_collection = force
             ref = receiver()
-            target = Value(6, (ref,))
+            target = Value(OBJECT, (ref,))
             properties = ref.get()._read(3).get()
             changes = []
             for i in range(28):
@@ -267,17 +270,17 @@ class DescriptorLookup(unittest.TestCase):
     def test_string_operations_respect_accessors_inherited_values_and_boundaries(self):
         parent = receiver()
         self.call("defineData", parent, "field", string("inherited"), True, False, False)
-        self.obj.get()._write(0, Value(6, (parent,)))
+        self.obj.get()._write(0, Value(OBJECT, (parent,)))
         self.assertFalse(self.call("jsHasOwnPropertyKey", self.target, string("field")))
         self.assertEqual(self.call("jsGet", self.target, "field")._read(0), "inherited")
         self.call("defineAccessorKey", self.obj, string("field"), Value(0, ()), Value(0, ()), True)
         self.assertTrue(self.call("jsHasOwnPropertyKey", self.target, string("field")))
         self.assertEqual(self.call("jsGet", self.target, "field").tag, 0)
-        self.obj.get()._write(8, False)
+        self.obj.get()._write(EXTENSIBLE, False)
         self.call("jsDefine", self.target, "field", string("replacement"))
         self.assertEqual(self.call("jsGet", self.target, "field")._read(0), "replacement")
-        self.obj.get()._write(10, "restricted")
-        self.obj.get()._write(11, vector(["field"]))
+        self.obj.get()._write(BOUNDARY, "restricted")
+        self.obj.get()._write(BLOCKED_NAMES, vector(["field"]))
         for name, args in (("jsDefine", (self.target, "field", string("new"))),
                            ("defineData", (self.obj, "field", string("new"), True, True, True)),
                            ("jsGet", (self.target, "field")),
@@ -291,22 +294,31 @@ class DescriptorLookup(unittest.TestCase):
                   Value(3, (0.0,)), Value(3, (-0.0,)), Value(3, (float("nan"),)),
                   Value(3, (float("inf"),)), Value(3, (1.0,)), string("1"),
                   string("x"), string("x"), symbol(), symbol(), self.target,
-                  Value(6, (self.obj,)), Value(6, (receiver(),))]
-        entries = _Cell(core["Entries"](vector(values), vector([]),
-                                        vector([i != 10 for i in range(len(values))]), 16.0))
+                  Value(OBJECT, (self.obj,)), Value(OBJECT, (receiver(),)),
+                  Value(UTF16, ("d800",)), Value(UTF16, ("dc00",)), Value(BIGINT, ("1",))]
+        runtime.Program(self.context)
+        # Insertion normalizes signed zero and maintains one live slot per key.
+        # Include deleted slots and look up both original and duplicate keys.
+        def table():
+            live = [i not in (5, 10, 15) for i in range(len(values))]
+            return _Cell(core["Entries"](vector(values), vector([]), vector(live),
+                                         float(sum(live)), core["EntryIndex"](0, ())))
 
         def exercise(force):
             self.context._heap.force_collection = force
             results = [self.call(operation, a, b)
                        for operation in ("jsStrictEqual", "jsSameValue", "jsSameValueZero")
                        for a in values for b in values]
-            return results, [self.call("entryIndex", entries, key) for key in values]
+            entries = table()
+            indices = [self.call("entryIndex", entries, key) for key in values]
+            self.assertEqual(entries.get()._read(4).tag, 1)
+            return results, indices
 
         direct = exercise(False)
         self.assertEqual(direct, exercise(True))
         self.assertEqual(direct[1][4:7], [4, 4, 6])
         self.assertEqual(direct[1][10:14], [11, 11, 12, 13])
-        self.assertEqual(direct[1][14:], [14, 14, 16])
+        self.assertEqual(direct[1][14:], [14, 14, 16, 17, 18, 19])
         values[11].cells[0].value = "other"
         self.assertEqual(exercise(False), exercise(True))
 
@@ -325,7 +337,7 @@ class DescriptorLookup(unittest.TestCase):
         missing = _Cell(None, False)
         for keys in ([], [string("x")]):
             entries = _Cell(core["Entries"](vector(keys), vector([]),
-                                            vector([False] * len(keys)), 0.0))
+                                            vector([False] * len(keys)), 0.0, core["EntryIndex"](0, ())))
             for force in (False, True):
                 self.context._heap.force_collection = force
                 self.assertEqual(core["entryIndex"](self.context, _Cell(entries), missing), -1)
@@ -358,7 +370,7 @@ class DescriptorLookup(unittest.TestCase):
 
     def test_inherited_reads_observe_replacement_and_prototype_boundaries(self):
         parent = receiver()
-        self.obj.get()._write(0, Value(6, (parent,)))
+        self.obj.get()._write(0, Value(OBJECT, (parent,)))
         for text in ("first", "changed"):
             self.call("defineData", parent, "key", string(text), True, True, True)
             self.assertEqual(self.call("jsGet", self.target, "key")._read(0), text)
@@ -375,14 +387,14 @@ class DescriptorLookup(unittest.TestCase):
         key = string("same")
         parent = receiver()
         self.call("defineDataKey", parent, key, string("parent"), True, True, True)
-        self.obj.get()._write(0, Value(6, (parent,)))
+        self.obj.get()._write(0, Value(OBJECT, (parent,)))
         self.assertEqual(self.get(key)._read(0), "parent")
         self.call("defineAccessorKey", self.obj, key, Value(0, ()), Value(0, ()), True)
         self.assertEqual(self.get(key).tag, 0)
         self.call("defineDataKey", self.obj, key, string("child"), True, True, True)
         self.assertEqual(self.get(key)._read(0), "child")
-        self.obj.get()._write(10, "fixture")
-        self.obj.get()._write(11, vector(["same"]))
+        self.obj.get()._write(BOUNDARY, "fixture")
+        self.obj.get()._write(BLOCKED_NAMES, vector(["same"]))
         with self.assertRaises(PortableFault):
             self.get(key)
 

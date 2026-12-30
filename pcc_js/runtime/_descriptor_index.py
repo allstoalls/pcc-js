@@ -9,14 +9,14 @@ value, so the cache is outside the managed object graph.
 from . import _values as _storage
 from ._support import _Cell, PortableFault
 from .units.runtime_source.core_ff9330b8ec.types import (
-    Type_t2p_rt_core_ts_JsValue_680____f07cc2648b as _Value,
-    Type_t2p_rt_core_ts_Property_3144____a80919f1a4 as _Property,
+    Type_t2p_rt_core_ts_JsValue_977____173020b428 as _Value,
+    Type_t2p_rt_core_ts_Property_4970____73041e626f as _Property,
 )
 
 # core.ts JsValue and Internal discriminants, and record field positions.
 _STRING = 4
-_SYMBOL = 5
-_OBJECT = 6
+_SYMBOL = 6
+_OBJECT = 7
 _ORDINARY = 0
 _ARRAY = 3
 # The pinned Internal enum uses consecutive tags for function through class.
@@ -26,9 +26,9 @@ _SIMPLE_DATA = _FUNCTION_KINDS | {_ORDINARY}
 _PROTO = 0
 _PROTO_BOUNDARY = 1
 _PROPERTIES = 3
-_INTERNAL = 5
-_EXTENSIBLE = 8
-_PROPERTY_BOUNDARY = 10
+_INTERNAL = 6
+_EXTENSIBLE = 9
+_PROPERTY_BOUNDARY = 11
 _KEY = 0
 _VALUE = 1
 _ACCESSOR = 4
@@ -126,7 +126,7 @@ def own_data(target, key_cell, *, string=False):
                     if index >= len(flags):
                         return None
                     if flags[int(index)].get():
-                        return cells[int(index)].get()
+                        return _storage._copy_722c8d56560652(cells[int(index)].get(), False)
                 # A hole may still have a descriptor or an inherited value.
         storage = obj._read(_PROPERTIES)
         if storage is None:
@@ -139,7 +139,7 @@ def own_data(target, key_cell, *, string=False):
             descriptor = properties.cells[slot].get().get()
             if descriptor._read(_UNIMPLEMENTED) or descriptor._read(_ACCESSOR):
                 return None
-            return descriptor._read(_VALUE)
+            return _storage._copy_722c8d56560652(descriptor._read(_VALUE), False)
         if obj._read(_PROTO_BOUNDARY):
             return None
         proto = obj._read(_PROTO)
@@ -219,6 +219,37 @@ def ordinary_slot(receiver, key_cell, *, object_value=False, raw_lookup=False):
     return string_slot(obj, storage.get(), key._read(0))
 
 
+def get_string(receiver, name):
+    return own_data(receiver.get(), name, string=True)
+
+
+def get_value(receiver, key):
+    return own_data(receiver.get(), key)
+
+
+def get_from(target, key, receiver):
+    # Only data properties can take the direct path. Accessors must observe
+    # the original receiver and are handled by the linked implementation.
+    return own_data(target.get(), key)
+
+
+def find_slot(receiver, key):
+    slot = ordinary_slot(receiver, key, raw_lookup=True)
+    return None if slot is None else float(slot)
+
+
+def has_own(receiver, key):
+    value = receiver.get()
+    if value.tag != _OBJECT or type(value._payload) is not tuple:
+        return None
+    slot = ordinary_slot(receiver, key, object_value=True)
+    return None if slot is None else slot >= 0
+
+
+def define_data(receiver, name, value, enumerable, writable, configurable):
+    return define_string(receiver, name, value, (enumerable, writable, configurable))
+
+
 def define_string(receiver, name_cell, value_cell, flags=None):
     """Build an ordinary data descriptor directly from a string argument.
 
@@ -244,7 +275,7 @@ def define_string(receiver, name_cell, value_cell, flags=None):
     slot = string_slot(obj, properties, name)
     if slot is None or (slot < 0 and not obj._read(_EXTENSIBLE)):
         return False
-    value = _storage._copy_37f69ecb266d05(value_cell.get(), False)
+    value = _storage._copy_722c8d56560652(value_cell.get(), False)
     if flags is None:
         enumerable = writable = configurable = True
     else:
@@ -343,14 +374,14 @@ def argument(arguments, index):
         return _Value._empty_0
     if not 0 <= position or int(position) != position:
         return None
-    return _storage._copy_37f69ecb266d05(cells[int(position)].get(), False)
+    return _storage._copy_722c8d56560652(cells[int(position)].get(), False)
 
 
 def own_key(cell):
     value = cell.get()
     if value.tag not in (_STRING, _SYMBOL):
         return None
-    return _storage._copy_37f69ecb266d05(value, False)
+    return _storage._copy_722c8d56560652(value, False)
 
 
 def ordinary_prototype(cell):
@@ -360,7 +391,7 @@ def ordinary_prototype(cell):
     obj = reference.get()
     if obj._read(_INTERNAL).tag not in _SIMPLE_DATA or obj._read(_PROTO_BOUNDARY):
         return None
-    return _storage._copy_37f69ecb266d05(obj._read(_PROTO), False)
+    return _storage._copy_722c8d56560652(obj._read(_PROTO), False)
 
 
 def is_callable(cell):

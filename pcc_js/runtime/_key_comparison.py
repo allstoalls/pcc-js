@@ -4,8 +4,20 @@ import math
 from ._support import _reference_identity
 
 _NUMBER = 3
-_SYMBOL = 5
-_OBJECT = 6
+_SYMBOL = 6
+_OBJECT = 7
+
+
+def strict(first, second):
+    return equal(first.get(), second, 'strict')
+
+
+def same(first, second):
+    return equal(first.get(), second, 'same')
+
+
+def zero(first, second):
+    return equal(first.get(), second, 'zero')
 
 
 def equal(left, right_cell, mode):
@@ -46,6 +58,10 @@ def entry_index(data_cell, key_cell):
     if storage is None:
         return None
     keys = storage.get().cells
+    # At eight slots the source switches to a maintained hash index.
+    # Preserve bucket construction, identity allocation and deletion order.
+    if len(keys) >= 8:
+        return None
     if not keys:
         return -1.0
     live = entries._read(2)

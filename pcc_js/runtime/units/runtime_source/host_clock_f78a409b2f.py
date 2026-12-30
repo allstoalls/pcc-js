@@ -133,15 +133,15 @@ def fn_t2p_rt_host_clock_ts_hostWallMillisecond_833da7671b(state) -> float:
         except _Return as returned:
             return returned.value
 
-def fn_t2p_rt_host_clock_ts_hostLocalUtcOffsetS_d3ee42c4ad(state, local_t2p_l4146_65b59192b6_0) -> float:
+def fn_t2p_rt_host_clock_ts_hostLocalUtcOffsetS_d3ee42c4ad(state, local_t2p_l6143_c49a7a2b54_0) -> float:
     "Generated function: fn_t2p_rt_host_clock_ts_hostLocalUtcOffsetS_d3ee42c4ad"
-    with state._heap.frame(state, (local_t2p_l4146_65b59192b6_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l6143_c49a7a2b54_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_2 = local_t2p_l4146_65b59192b6_0.get()
+                value_2 = local_t2p_l6143_c49a7a2b54_0.get()
                 value_3 = value_2
                 if math.isnan(value_3):
                     value_3 = 0

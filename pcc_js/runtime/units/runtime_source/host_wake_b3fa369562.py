@@ -35,7 +35,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeEpoch_603____cb5d4be60f(state):
                         value_1 = _roots.keep(state._native.wake_epoch())
                         if value_1 is None:
                             raise PortableFault(1, "t2p: native host wake is unavailable")
-                        local_t2p_l5425_c733796764_1 = value_1
+                        local_t2p_l8155_fd43152087_1 = value_1
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                             _stmt_stack[-2].append(_stmt_error.value)
@@ -47,11 +47,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeEpoch_603____cb5d4be60f(state):
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_3 = local_t2p_l5425_c733796764_1
+                        value_3 = local_t2p_l8155_fd43152087_1
                         value_4 = value_3 & 4294967295
                         value_5 = int(value_4) & ((1 << 64) - 1)
                         value_6 = float(value_5)
-                        value_7 = local_t2p_l5425_c733796764_1
+                        value_7 = local_t2p_l8155_fd43152087_1
                         value_8 = 32
                         value_8 &= 63
                         if value_8 >= 64:
@@ -61,13 +61,13 @@ def fn_t2p_rt_host_wake_ts_hostWakeEpoch_603____cb5d4be60f(state):
                         value_10 = int(value_9) & ((1 << 64) - 1)
                         value_11 = float(value_10)
                         value_12 = Type_t2p_rt_host_wake_ts_HostWakeStamp_188____f9d582aaa3(value_6, value_11)
-                        local_t2p_l5426_8d5e196352_12 = _roots.bind(_Cell(value_12))
+                        local_t2p_l8156_4b41808f8c_12 = _roots.bind(_Cell(value_12))
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
-                    value_14 = _roots.keep(local_t2p_l5426_8d5e196352_12)
+                    value_14 = _roots.keep(local_t2p_l8156_4b41808f8c_12)
                     value_15 = value_14
                 _roots.operands[0].append(value_15)
                 return value_15
@@ -123,9 +123,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeSignal_685___1f41927476(state) -> None:
         except _Return as returned:
             return returned.value
 
-def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427_005c8ae944_0) -> None:
+def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l8157_aec20828a7_0) -> None:
     "Generated function: fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2"
-    with state._heap.frame(state, (local_t2p_l5427_005c8ae944_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l8157_aec20828a7_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
@@ -133,24 +133,24 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
             try:
                 with _roots.heap.scope_context:
                     try:
-                        value_2 = local_t2p_l5427_005c8ae944_0.get()
+                        value_2 = local_t2p_l8157_aec20828a7_0.get()
                         if value_2 is None:
                             raise PortableFault(1, None)
                         value_3 = value_2.get()
                         value_4 = (value_3._fields[0].get() if value_3._addressed & (1 << 0) else value_3._fields[0])
-                        local_t2p_l5428_837711f2ef_4 = value_4
+                        local_t2p_l8158_b75b7c2a9c_4 = value_4
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_6 = local_t2p_l5427_005c8ae944_0.get()
+                        value_6 = local_t2p_l8157_aec20828a7_0.get()
                         if value_6 is None:
                             raise PortableFault(1, None)
                         value_7 = value_6.get()
                         value_8 = (value_7._fields[1].get() if value_7._addressed & (1 << 1) else value_7._fields[1])
-                        local_t2p_l5429_4dff7f8c22_8 = value_8
+                        local_t2p_l8159_4c9e37d2da_8 = value_8
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -158,11 +158,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_10 = local_t2p_l5428_837711f2ef_4
+                        value_10 = local_t2p_l8158_b75b7c2a9c_4
                         value_11 = value_10 >= 0.0
                         value_12 = value_11
                         if value_11:
-                            value_13 = local_t2p_l5428_837711f2ef_4
+                            value_13 = local_t2p_l8158_b75b7c2a9c_4
                             value_14 = value_13 <= 4294967295.0
                             value_12 = value_14
                         if value_12:
@@ -193,11 +193,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_15 = local_t2p_l5429_4dff7f8c22_8
+                        value_15 = local_t2p_l8159_4c9e37d2da_8
                         value_16 = value_15 >= 0.0
                         value_17 = value_16
                         if value_16:
-                            value_18 = local_t2p_l5429_4dff7f8c22_8
+                            value_18 = local_t2p_l8159_4c9e37d2da_8
                             value_19 = value_18 <= 4294967295.0
                             value_17 = value_19
                         if value_17:
@@ -227,7 +227,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_20 = local_t2p_l5428_837711f2ef_4
+                        value_20 = local_t2p_l8158_b75b7c2a9c_4
                         value_21 = value_20
                         if math.isnan(value_21):
                             value_21 = 0
@@ -236,7 +236,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                         else:
                             value_21 = int(value_21)
                         value_22 = int(value_21) & ((1 << 64) - 1)
-                        local_t2p_l5430_c7a7ca57e3_22 = value_22
+                        local_t2p_l8160_fe6da1646d_22 = value_22
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -244,9 +244,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_24 = local_t2p_l5430_c7a7ca57e3_22
+                        value_24 = local_t2p_l8160_fe6da1646d_22
                         value_25 = float(value_24)
-                        value_26 = local_t2p_l5428_837711f2ef_4
+                        value_26 = local_t2p_l8158_b75b7c2a9c_4
                         value_27 = value_25 == value_26
                         if value_27:
                             pass
@@ -275,7 +275,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_28 = local_t2p_l5429_4dff7f8c22_8
+                        value_28 = local_t2p_l8159_4c9e37d2da_8
                         value_29 = value_28
                         if math.isnan(value_29):
                             value_29 = 0
@@ -284,7 +284,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                         else:
                             value_29 = int(value_29)
                         value_30 = int(value_29) & ((1 << 64) - 1)
-                        local_t2p_l5431_3624ff84ed_30 = value_30
+                        local_t2p_l8161_e50a86ef0a_30 = value_30
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -292,9 +292,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_32 = local_t2p_l5431_3624ff84ed_30
+                        value_32 = local_t2p_l8161_e50a86ef0a_30
                         value_33 = float(value_32)
-                        value_34 = local_t2p_l5429_4dff7f8c22_8
+                        value_34 = local_t2p_l8159_4c9e37d2da_8
                         value_35 = value_33 == value_34
                         if value_35:
                             pass
@@ -324,8 +324,8 @@ def fn_t2p_rt_host_wake_ts_hostWakeWait_753____46d40cafd2(state, local_t2p_l5427
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_36 = local_t2p_l5430_c7a7ca57e3_22
-                        value_37 = local_t2p_l5431_3624ff84ed_30
+                        value_36 = local_t2p_l8160_fe6da1646d_22
+                        value_37 = local_t2p_l8161_e50a86ef0a_30
                         value_38 = 32
                         value_38 &= 63
                         if value_38 >= 64:
@@ -377,7 +377,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeTime_1018____2dda12fa9e(state):
                         value_1 = _roots.keep(state._native.clock("elapsed"))
                         if value_1 is None:
                             raise PortableFault(1, "t2p: native host wake is unavailable")
-                        local_t2p_l5432_8223d45a5a_1 = value_1
+                        local_t2p_l8162_14ea660a1e_1 = value_1
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                             _stmt_stack[-2].append(_stmt_error.value)
@@ -389,11 +389,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeTime_1018____2dda12fa9e(state):
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_3 = local_t2p_l5432_8223d45a5a_1
+                        value_3 = local_t2p_l8162_14ea660a1e_1
                         value_4 = value_3 & 4294967295
                         value_5 = int(value_4) & ((1 << 64) - 1)
                         value_6 = float(value_5)
-                        value_7 = local_t2p_l5432_8223d45a5a_1
+                        value_7 = local_t2p_l8162_14ea660a1e_1
                         value_8 = 32
                         value_8 &= 63
                         if value_8 >= 64:
@@ -403,13 +403,13 @@ def fn_t2p_rt_host_wake_ts_hostWakeTime_1018____2dda12fa9e(state):
                         value_10 = int(value_9) & ((1 << 64) - 1)
                         value_11 = float(value_10)
                         value_12 = Type_t2p_rt_host_wake_ts_HostWakeStamp_188____f9d582aaa3(value_6, value_11)
-                        local_t2p_l5433_06f4af59c2_12 = _roots.bind(_Cell(value_12))
+                        local_t2p_l8163_feb70e7cd7_12 = _roots.bind(_Cell(value_12))
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
-                    value_14 = _roots.keep(local_t2p_l5433_06f4af59c2_12)
+                    value_14 = _roots.keep(local_t2p_l8163_feb70e7cd7_12)
                     value_15 = value_14
                 _roots.operands[0].append(value_15)
                 return value_15
@@ -440,9 +440,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeTime_1018____2dda12fa9e(state):
         except _Return as returned:
             return returned.value
 
-def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l5434_631fb1ef12_0, local_t2p_l5435_1666ed90bf_1) -> None:
+def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l8164_6d1a8b9a1a_0, local_t2p_l8165_eb4362d9ac_1) -> None:
     "Generated function: fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c"
-    with state._heap.frame(state, (local_t2p_l5434_631fb1ef12_0, local_t2p_l5435_1666ed90bf_1,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l8164_6d1a8b9a1a_0, local_t2p_l8165_eb4362d9ac_1,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
@@ -450,48 +450,48 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
             try:
                 with _roots.heap.scope_context:
                     try:
-                        value_3 = local_t2p_l5434_631fb1ef12_0.get()
+                        value_3 = local_t2p_l8164_6d1a8b9a1a_0.get()
                         if value_3 is None:
                             raise PortableFault(1, None)
                         value_4 = value_3.get()
                         value_5 = (value_4._fields[0].get() if value_4._addressed & (1 << 0) else value_4._fields[0])
-                        local_t2p_l5436_5ee9245b04_5 = value_5
+                        local_t2p_l8166_b4a675747c_5 = value_5
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_7 = local_t2p_l5434_631fb1ef12_0.get()
+                        value_7 = local_t2p_l8164_6d1a8b9a1a_0.get()
                         if value_7 is None:
                             raise PortableFault(1, None)
                         value_8 = value_7.get()
                         value_9 = (value_8._fields[1].get() if value_8._addressed & (1 << 1) else value_8._fields[1])
-                        local_t2p_l5437_33e45a3b34_9 = value_9
+                        local_t2p_l8167_d5fe5dd530_9 = value_9
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_11 = local_t2p_l5435_1666ed90bf_1.get()
+                        value_11 = local_t2p_l8165_eb4362d9ac_1.get()
                         if value_11 is None:
                             raise PortableFault(1, None)
                         value_12 = value_11.get()
                         value_13 = (value_12._fields[0].get() if value_12._addressed & (1 << 0) else value_12._fields[0])
-                        local_t2p_l5438_4e9e4f61eb_13 = value_13
+                        local_t2p_l8168_3fcd1cf3f4_13 = value_13
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_15 = local_t2p_l5435_1666ed90bf_1.get()
+                        value_15 = local_t2p_l8165_eb4362d9ac_1.get()
                         if value_15 is None:
                             raise PortableFault(1, None)
                         value_16 = value_15.get()
                         value_17 = (value_16._fields[1].get() if value_16._addressed & (1 << 1) else value_16._fields[1])
-                        local_t2p_l5439_1dc6849a33_17 = value_17
+                        local_t2p_l8169_51aa225b64_17 = value_17
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -499,11 +499,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_19 = local_t2p_l5436_5ee9245b04_5
+                        value_19 = local_t2p_l8166_b4a675747c_5
                         value_20 = value_19 >= 0.0
                         value_21 = value_20
                         if value_20:
-                            value_22 = local_t2p_l5436_5ee9245b04_5
+                            value_22 = local_t2p_l8166_b4a675747c_5
                             value_23 = value_22 <= 4294967295.0
                             value_21 = value_23
                         if value_21:
@@ -534,11 +534,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_24 = local_t2p_l5437_33e45a3b34_9
+                        value_24 = local_t2p_l8167_d5fe5dd530_9
                         value_25 = value_24 >= 0.0
                         value_26 = value_25
                         if value_25:
-                            value_27 = local_t2p_l5437_33e45a3b34_9
+                            value_27 = local_t2p_l8167_d5fe5dd530_9
                             value_28 = value_27 <= 4294967295.0
                             value_26 = value_28
                         if value_26:
@@ -568,7 +568,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_29 = local_t2p_l5436_5ee9245b04_5
+                        value_29 = local_t2p_l8166_b4a675747c_5
                         value_30 = value_29
                         if math.isnan(value_30):
                             value_30 = 0
@@ -577,7 +577,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                         else:
                             value_30 = int(value_30)
                         value_31 = int(value_30) & ((1 << 64) - 1)
-                        local_t2p_l5440_c195c7552d_31 = value_31
+                        local_t2p_l8170_c118b531de_31 = value_31
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -585,9 +585,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_33 = local_t2p_l5440_c195c7552d_31
+                        value_33 = local_t2p_l8170_c118b531de_31
                         value_34 = float(value_33)
-                        value_35 = local_t2p_l5436_5ee9245b04_5
+                        value_35 = local_t2p_l8166_b4a675747c_5
                         value_36 = value_34 == value_35
                         if value_36:
                             pass
@@ -616,7 +616,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_37 = local_t2p_l5437_33e45a3b34_9
+                        value_37 = local_t2p_l8167_d5fe5dd530_9
                         value_38 = value_37
                         if math.isnan(value_38):
                             value_38 = 0
@@ -625,7 +625,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                         else:
                             value_38 = int(value_38)
                         value_39 = int(value_38) & ((1 << 64) - 1)
-                        local_t2p_l5441_75a18290ed_39 = value_39
+                        local_t2p_l8171_71fcab0047_39 = value_39
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -633,9 +633,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_41 = local_t2p_l5441_75a18290ed_39
+                        value_41 = local_t2p_l8171_71fcab0047_39
                         value_42 = float(value_41)
-                        value_43 = local_t2p_l5437_33e45a3b34_9
+                        value_43 = local_t2p_l8167_d5fe5dd530_9
                         value_44 = value_42 == value_43
                         if value_44:
                             pass
@@ -665,11 +665,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_45 = local_t2p_l5438_4e9e4f61eb_13
+                        value_45 = local_t2p_l8168_3fcd1cf3f4_13
                         value_46 = value_45 >= 0.0
                         value_47 = value_46
                         if value_46:
-                            value_48 = local_t2p_l5438_4e9e4f61eb_13
+                            value_48 = local_t2p_l8168_3fcd1cf3f4_13
                             value_49 = value_48 <= 4294967295.0
                             value_47 = value_49
                         if value_47:
@@ -700,11 +700,11 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_50 = local_t2p_l5439_1dc6849a33_17
+                        value_50 = local_t2p_l8169_51aa225b64_17
                         value_51 = value_50 >= 0.0
                         value_52 = value_51
                         if value_51:
-                            value_53 = local_t2p_l5439_1dc6849a33_17
+                            value_53 = local_t2p_l8169_51aa225b64_17
                             value_54 = value_53 <= 4294967295.0
                             value_52 = value_54
                         if value_52:
@@ -734,7 +734,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_55 = local_t2p_l5438_4e9e4f61eb_13
+                        value_55 = local_t2p_l8168_3fcd1cf3f4_13
                         value_56 = value_55
                         if math.isnan(value_56):
                             value_56 = 0
@@ -743,7 +743,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                         else:
                             value_56 = int(value_56)
                         value_57 = int(value_56) & ((1 << 64) - 1)
-                        local_t2p_l5442_6c87799489_57 = value_57
+                        local_t2p_l8172_51413ed529_57 = value_57
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -751,9 +751,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_59 = local_t2p_l5442_6c87799489_57
+                        value_59 = local_t2p_l8172_51413ed529_57
                         value_60 = float(value_59)
-                        value_61 = local_t2p_l5438_4e9e4f61eb_13
+                        value_61 = local_t2p_l8168_3fcd1cf3f4_13
                         value_62 = value_60 == value_61
                         if value_62:
                             pass
@@ -782,7 +782,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     try:
-                        value_63 = local_t2p_l5439_1dc6849a33_17
+                        value_63 = local_t2p_l8169_51aa225b64_17
                         value_64 = value_63
                         if math.isnan(value_64):
                             value_64 = 0
@@ -791,7 +791,7 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                         else:
                             value_64 = int(value_64)
                         value_65 = int(value_64) & ((1 << 64) - 1)
-                        local_t2p_l5443_191b47f0f7_65 = value_65
+                        local_t2p_l8173_06491d5f19_65 = value_65
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
@@ -799,9 +799,9 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_67 = local_t2p_l5443_191b47f0f7_65
+                        value_67 = local_t2p_l8173_06491d5f19_65
                         value_68 = float(value_67)
-                        value_69 = local_t2p_l5439_1dc6849a33_17
+                        value_69 = local_t2p_l8169_51aa225b64_17
                         value_70 = value_68 == value_69
                         if value_70:
                             pass
@@ -831,8 +831,8 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_71 = local_t2p_l5440_c195c7552d_31
-                        value_72 = local_t2p_l5441_75a18290ed_39
+                        value_71 = local_t2p_l8170_c118b531de_31
+                        value_72 = local_t2p_l8171_71fcab0047_39
                         value_73 = 32
                         value_73 &= 63
                         if value_73 >= 64:
@@ -842,8 +842,8 @@ def fn_t2p_rt_host_wake_ts_hostWakeWaitUntil_10_1dd7b52f1c(state, local_t2p_l543
                         value_75 = int(value_74) & ((1 << 64) - 1)
                         value_76 = value_71 | value_75
                         value_77 = int(value_76) & ((1 << 64) - 1)
-                        value_78 = local_t2p_l5442_6c87799489_57
-                        value_79 = local_t2p_l5443_191b47f0f7_65
+                        value_78 = local_t2p_l8172_51413ed529_57
+                        value_79 = local_t2p_l8173_06491d5f19_65
                         value_80 = 32
                         value_80 &= 63
                         if value_80 >= 64:

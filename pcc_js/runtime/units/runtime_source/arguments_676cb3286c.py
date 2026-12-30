@@ -6,14 +6,14 @@ import sys
 from pcc_js.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_js.runtime import _values as _storage
 _linked_fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885 = False
-def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l3528_9cb06596b3_0, local_t2p_l3529_5a998bea3f_1, local_t2p_l3530_97c4372161_2, local_t2p_l3531_6901c8c4f6_3):
+def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l4953_3104cf5079_0, local_t2p_l4954_6f02639429_1, local_t2p_l4955_6a0079eda9_2, local_t2p_l4956_aaa4452d9f_3):
     "Generated function: fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885"
-    global _linked_fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885, unit_ac2a4879f67a, unit_d79bc5f7d0bd
+    global _linked_fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885, unit_d79bc5f7d0bd, unit_f27a6b9cd6f7
     if not _linked_fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         _linked_fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885 = True
-    with state._heap.frame(state, (local_t2p_l3528_9cb06596b3_0, local_t2p_l3529_5a998bea3f_1, local_t2p_l3530_97c4372161_2, local_t2p_l3531_6901c8c4f6_3,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l4953_3104cf5079_0, local_t2p_l4954_6f02639429_1, local_t2p_l4955_6a0079eda9_2, local_t2p_l4956_aaa4452d9f_3,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
@@ -22,15 +22,15 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                 with _roots.heap.scope_context:
                     try:
                         value_5 = _Vector([], 0)
-                        local_t2p_l3532_2f2c2e7d45_5 = _roots.bind(_Cell(value_5))
+                        local_t2p_l4957_6fe1f7b42d_5 = _roots.bind(_Cell(value_5))
                     finally:
                         if _stmt_heap.tables:
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
-                    value_7 = _roots.keep(local_t2p_l3532_2f2c2e7d45_5)
+                    value_7 = _roots.keep(local_t2p_l4957_6fe1f7b42d_5)
                     value_8 = value_7
-                local_t2p_l3533_c798d17733_8 = _roots.bind(_Cell(value_8))
+                local_t2p_l4958_81c98f62f7_8 = _roots.bind(_Cell(value_8))
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
@@ -42,12 +42,12 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                     if _stmt_heap.work >= _stmt_heap._poll_at:
                         _stmt_heap.collect()
             with _roots.heap.statement_context:
-                value_10 = local_t2p_l3530_97c4372161_2.get()
+                value_10 = local_t2p_l4955_6a0079eda9_2.get()
                 value_11 = not (value_10)
                 if value_11:
                     with _roots.heap.statement_context:
                         try:
-                            value_12 = local_t2p_l3529_5a998bea3f_1.get()
+                            value_12 = local_t2p_l4954_6f02639429_1.get()
                             if value_12 is None:
                                 raise PortableFault(1, None)
                             value_13 = value_12.get()
@@ -55,7 +55,7 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                             value_15 = int(value_14) & ((1 << 64) - 1)
                             value_16 = float(value_15)
                             value_17 = value_16 - 1.0
-                            local_t2p_l3534_16c797a44f_17 = value_17
+                            local_t2p_l4959_40d02c64c0_17 = value_17
                         finally:
                             if _stmt_heap.tables:
                                 _stmt_heap.work += 1
@@ -64,7 +64,7 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                         with _roots.heap.statement_context:
                             while True:
                                 try:
-                                    value_19 = local_t2p_l3534_16c797a44f_17
+                                    value_19 = local_t2p_l4959_40d02c64c0_17
                                     value_20 = value_19 >= 0.0
                                     value_21 = value_20
                                 finally:
@@ -77,11 +77,11 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                 try:
                                     with _roots.heap.scope_context:
                                         try:
-                                            value_22 = local_t2p_l3529_5a998bea3f_1.get()
+                                            value_22 = local_t2p_l4954_6f02639429_1.get()
                                             if value_22 is None:
                                                 raise PortableFault(1, None)
                                             value_23 = value_22.get()
-                                            value_24 = local_t2p_l3534_16c797a44f_17
+                                            value_24 = local_t2p_l4959_40d02c64c0_17
                                             value_25 = value_24
                                             if math.isnan(value_25):
                                                 value_25 = 0
@@ -93,14 +93,14 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                             if value_26 < 0 or value_26 >= len(value_23.cells):
                                                 raise PortableFault(1, None)
                                             value_27 = value_23.cells[value_26].get()
-                                            local_t2p_l3535_8cdb4e2d8a_27 = _roots.bind(_Cell(value_27))
+                                            local_t2p_l4960_cee47f3465_27 = _roots.bind(_Cell(value_27))
                                         finally:
                                             if _stmt_heap.tables:
                                                 _stmt_heap.work += 1
                                                 if _stmt_heap.work >= _stmt_heap._poll_at:
                                                     _stmt_heap.collect()
                                         try:
-                                            local_t2p_l3536_e96ab14ec1_28 = False
+                                            local_t2p_l4961_d731338161_28 = False
                                         finally:
                                             if _stmt_heap.tables:
                                                 _stmt_heap.work += 1
@@ -108,11 +108,11 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                     _stmt_heap.collect()
                                         with _roots.heap.statement_context:
                                             def value_30():
-                                                nonlocal local_t2p_l3534_16c797a44f_17, local_t2p_l3536_e96ab14ec1_28
+                                                nonlocal local_t2p_l4959_40d02c64c0_17, local_t2p_l4961_d731338161_28
                                                 try:
-                                                    value_31 = local_t2p_l3534_16c797a44f_17
+                                                    value_31 = local_t2p_l4959_40d02c64c0_17
                                                     value_32 = value_31 + 1.0
-                                                    local_t2p_l3537_4de6216c0f_32 = value_32
+                                                    local_t2p_l4962_152aed8a56_32 = value_32
                                                 finally:
                                                     if _stmt_heap.tables:
                                                         _stmt_heap.work += 1
@@ -121,8 +121,8 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                 with _roots.heap.statement_context:
                                                     while True:
                                                         try:
-                                                            value_34 = local_t2p_l3537_4de6216c0f_32
-                                                            value_35 = local_t2p_l3529_5a998bea3f_1.get()
+                                                            value_34 = local_t2p_l4962_152aed8a56_32
+                                                            value_35 = local_t2p_l4954_6f02639429_1.get()
                                                             if value_35 is None:
                                                                 raise PortableFault(1, None)
                                                             value_36 = value_35.get()
@@ -140,13 +140,13 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                             break
                                                         try:
                                                             with _roots.heap.statement_context:
-                                                                value_42 = local_t2p_l3529_5a998bea3f_1.get()
+                                                                value_42 = local_t2p_l4954_6f02639429_1.get()
                                                                 _stmt_stack[-1].append(value_42)
                                                                 if value_42 is None:
                                                                     raise PortableFault(1, None)
                                                                 value_43 = value_42.get()
                                                                 _stmt_stack[-1].append(value_43)
-                                                                value_44 = local_t2p_l3537_4de6216c0f_32
+                                                                value_44 = local_t2p_l4962_152aed8a56_32
                                                                 value_45 = value_44
                                                                 if math.isnan(value_45):
                                                                     value_45 = 0
@@ -159,12 +159,12 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                                     raise PortableFault(1, None)
                                                                 value_47 = value_43.cells[value_46].get()
                                                                 _stmt_stack[-1].append(value_47)
-                                                                value_48 = local_t2p_l3535_8cdb4e2d8a_27.get()
+                                                                value_48 = local_t2p_l4960_cee47f3465_27.get()
                                                                 _stmt_stack[-1].append(value_48)
                                                                 value_49 = _reference_identity(value_47) == _reference_identity(value_48)
                                                                 if value_49:
                                                                     try:
-                                                                        local_t2p_l3536_e96ab14ec1_28 = True
+                                                                        local_t2p_l4961_d731338161_28 = True
                                                                     finally:
                                                                         if _stmt_heap.tables:
                                                                             _stmt_heap.work += 1
@@ -178,9 +178,9 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                             break
                                                         try:
                                                             try:
-                                                                value_50 = local_t2p_l3537_4de6216c0f_32
+                                                                value_50 = local_t2p_l4962_152aed8a56_32
                                                                 value_51 = value_50 + 1.0
-                                                                local_t2p_l3537_4de6216c0f_32 = value_51
+                                                                local_t2p_l4962_152aed8a56_32 = value_51
                                                             finally:
                                                                 if _stmt_heap.tables:
                                                                     _stmt_heap.work += 1
@@ -192,12 +192,12 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                             break
                                             value_30()
                                         with _roots.heap.statement_context:
-                                            value_52 = local_t2p_l3536_e96ab14ec1_28
+                                            value_52 = local_t2p_l4961_d731338161_28
                                             value_53 = not (value_52)
                                             value_54 = value_53
                                             if value_53:
-                                                value_55 = local_t2p_l3534_16c797a44f_17
-                                                value_56 = local_t2p_l3528_9cb06596b3_0.get()
+                                                value_55 = local_t2p_l4959_40d02c64c0_17
+                                                value_56 = local_t2p_l4953_3104cf5079_0.get()
                                                 _stmt_stack[-1].append(value_56)
                                                 if value_56 is None:
                                                     raise PortableFault(1, None)
@@ -210,9 +210,9 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                 value_54 = value_61
                                             if value_54:
                                                 def value_62():
-                                                    nonlocal local_t2p_l3534_16c797a44f_17, local_t2p_l3536_e96ab14ec1_28
+                                                    nonlocal local_t2p_l4959_40d02c64c0_17, local_t2p_l4961_d731338161_28
                                                     with _roots.heap.statement_context:
-                                                        value_63 = local_t2p_l3533_c798d17733_8.get()
+                                                        value_63 = local_t2p_l4958_81c98f62f7_8.get()
                                                         _stmt_stack[-1].append(value_63)
                                                         if value_63 is None:
                                                             raise PortableFault(1, None)
@@ -222,24 +222,24 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                             with _roots.heap.statement_context:
                                                                 with _roots.heap.scope_context:
                                                                     try:
-                                                                        value_65 = local_t2p_l3534_16c797a44f_17
-                                                                        local_t2p_l3538_4638d073dd_65 = value_65
+                                                                        value_65 = local_t2p_l4959_40d02c64c0_17
+                                                                        local_t2p_l4963_230953d218_65 = value_65
                                                                     finally:
                                                                         if _stmt_heap.tables:
                                                                             _stmt_heap.work += 1
                                                                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                                                                 _stmt_heap.collect()
-                                                                    value_67 = local_t2p_l3538_4638d073dd_65
+                                                                    value_67 = local_t2p_l4963_230953d218_65
                                                                     value_68 = value_67 == 0.0
                                                                     if value_68:
                                                                         value_69 = "0"
                                                                     else:
-                                                                        value_70 = local_t2p_l3538_4638d073dd_65
+                                                                        value_70 = local_t2p_l4963_230953d218_65
                                                                         value_71 = _roots.keep(_t2p_float_text(value_70, 64, "Decimal"))
                                                                         value_69 = value_71
                                                                     value_72 = _roots.keep(value_69)
                                                                 value_73 = "" + value_72
-                                                                value_74 = local_t2p_l3535_8cdb4e2d8a_27.get()
+                                                                value_74 = local_t2p_l4960_cee47f3465_27.get()
                                                                 _stmt_stack[-1].append(value_74)
                                                                 value_75 = _Cell(value_74)
                                                                 _stmt_stack[-1].append(value_75)
@@ -252,7 +252,7 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                                         return value_76(value_78)
                                                                     return _Function(fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620, invoke, clone, state._function_code(fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620), (state, capture0,))
                                                                 value_79 = _roots.keep(value_76(value_75))
-                                                                value_80 = local_t2p_l3535_8cdb4e2d8a_27.get()
+                                                                value_80 = local_t2p_l4960_cee47f3465_27.get()
                                                                 _stmt_stack[-1].append(value_80)
                                                                 value_81 = _Cell(value_80)
                                                                 _stmt_stack[-1].append(value_81)
@@ -265,9 +265,9 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                                                         return value_82(value_84)
                                                                     return _Function(fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c, invoke, clone, state._function_code(fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c), (state, capture0,))
                                                                 value_85 = _roots.keep(value_82(value_81))
-                                                                value_86 = _roots.keep(unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsArgumentAlias_7210____77e855faa1(value_73, value_79, value_85, True))
-                                                                local_t2p_l3539_4b049d8197_86 = _roots.bind(_Cell(value_86))
-                                                            value_88 = _roots.keep(local_t2p_l3539_4b049d8197_86)
+                                                                value_86 = _roots.keep(unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsArgumentAlias_9733____c235cb3216(value_73, value_79, value_85, True))
+                                                                local_t2p_l4964_e458f1b087_86 = _roots.bind(_Cell(value_86))
+                                                            value_88 = _roots.keep(local_t2p_l4964_e458f1b087_86)
                                                             value_89 = value_88
                                                         value_90 = value_64.capacity
                                                         try:
@@ -287,9 +287,9 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                                     break
                                 try:
                                     try:
-                                        value_92 = local_t2p_l3534_16c797a44f_17
+                                        value_92 = local_t2p_l4959_40d02c64c0_17
                                         value_93 = value_92 - 1.0
-                                        local_t2p_l3534_16c797a44f_17 = value_93
+                                        local_t2p_l4959_40d02c64c0_17 = value_93
                                     finally:
                                         if _stmt_heap.tables:
                                             _stmt_heap.work += 1
@@ -303,24 +303,24 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
                     pass
             _stmt_stack.append([])
             try:
-                value_94 = local_t2p_l3528_9cb06596b3_0.get()
+                value_94 = local_t2p_l4953_3104cf5079_0.get()
                 _stmt_stack[-1].append(value_94)
                 value_95 = _Cell(value_94)
                 _stmt_stack[-1].append(value_95)
-                value_96 = local_t2p_l3533_c798d17733_8.get()
+                value_96 = local_t2p_l4958_81c98f62f7_8.get()
                 _stmt_stack[-1].append(value_96)
                 value_97 = _Cell(value_96)
                 _stmt_stack[-1].append(value_97)
-                value_98 = local_t2p_l3530_97c4372161_2.get()
+                value_98 = local_t2p_l4955_6a0079eda9_2.get()
                 value_99 = _Cell(value_98)
                 _stmt_stack[-1].append(value_99)
-                value_100 = local_t2p_l3531_6901c8c4f6_3.get()
+                value_100 = local_t2p_l4956_aaa4452d9f_3.get()
                 _stmt_stack[-1].append(value_100)
-                value_101 = _storage._copy_37f69ecb266d05(value_100, False)
+                value_101 = _storage._copy_722c8d56560652(value_100, False)
                 _stmt_stack[-1].append(value_101)
                 value_102 = _Cell(value_101)
                 _stmt_stack[-1].append(value_102)
-                value_103 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsArgumentsObject_182649__6c37f9b3dd(state, value_95, value_97, value_99, value_102)
+                value_103 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArgumentsObject_269961__5270b43cd8(state, value_95, value_97, value_99, value_102)
                 _stmt_stack[-1].append(value_103)
                 _roots.operands[0].append(value_103)
                 return value_103
@@ -352,23 +352,23 @@ def fn_t2p_rt_arguments_ts_jsArgumentsNew_423___80573e0885(state, local_t2p_l352
             return returned.value
 
 _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620 = False
-def fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620(state, local_t2p_l3540_d838e5a9ca_0):
+def fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620(state, local_t2p_l4965_906a663b41_0):
     "Generated function: fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620"
     global _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620, unit_a28d0c353178
     if not _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620:
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620 = True
-    with state._heap.frame(state, (local_t2p_l3540_d838e5a9ca_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l4965_906a663b41_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_2 = local_t2p_l3540_d838e5a9ca_0.get()
+                value_2 = local_t2p_l4965_906a663b41_0.get()
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell(value_2)
                 _stmt_stack[-1].append(value_3)
-                value_4 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_4964____3ca321c86b(state, value_3)
+                value_4 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_3)
                 _stmt_stack[-1].append(value_4)
                 _roots.operands[0].append(value_4)
                 return value_4
@@ -387,29 +387,29 @@ def fn_t2p_rt_arguments_ts_t2p_static_fn_899____a9151ab620(state, local_t2p_l354
             return returned.value
 
 _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c = False
-def fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c(state, local_t2p_l3541_d0822df176_0, local_t2p_l3542_fcfa1af462_1) -> None:
+def fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c(state, local_t2p_l4966_bc6da5f79b_0, local_t2p_l4967_c9baa8336f_1) -> None:
     "Generated function: fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c"
     global _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c, unit_a28d0c353178
     if not _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c:
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         _linked_fn_t2p_rt_arguments_ts_t2p_static_fn_952____6779830b0c = True
-    with state._heap.frame(state, (local_t2p_l3541_d0822df176_0, local_t2p_l3542_fcfa1af462_1,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l4966_bc6da5f79b_0, local_t2p_l4967_c9baa8336f_1,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_3 = local_t2p_l3541_d0822df176_0.get()
+                value_3 = local_t2p_l4966_bc6da5f79b_0.get()
                 _stmt_stack[-1].append(value_3)
                 value_4 = _Cell(value_3)
                 _stmt_stack[-1].append(value_4)
-                value_5 = local_t2p_l3542_fcfa1af462_1.get()
+                value_5 = local_t2p_l4967_c9baa8336f_1.get()
                 _stmt_stack[-1].append(value_5)
-                value_6 = _storage._copy_37f69ecb266d05(value_5, False)
+                value_6 = _storage._copy_722c8d56560652(value_5, False)
                 _stmt_stack[-1].append(value_6)
                 value_7 = _Cell(value_6)
                 _stmt_stack[-1].append(value_7)
-                value_8 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncWriteCell_5157____f3be5c3a12(state, value_4, value_7)
+                value_8 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncWriteCell_6136____db03af190a(state, value_4, value_7)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)

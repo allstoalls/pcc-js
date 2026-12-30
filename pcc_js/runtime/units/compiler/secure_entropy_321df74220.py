@@ -5,21 +5,21 @@ import sys
 
 from pcc_js.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_js.runtime import _values as _storage
-def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l15530_b9b084dce0_0, local_t2p_l15531_478984efca_1) -> str:
+def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l30866_1366c1a9e8_0, local_t2p_l30867_09c6d95955_1) -> str:
     "Generated function: fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de"
-    with state._heap.frame(state, (local_t2p_l15530_b9b084dce0_0, local_t2p_l15531_478984efca_1,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l30866_1366c1a9e8_0, local_t2p_l30867_09c6d95955_1,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             try:
-                local_t2p_l15532_e35c490109_2 = ""
+                local_t2p_l30868_a479cbc023_2 = ""
             finally:
                 if _stmt_heap.tables:
                     _stmt_heap.work += 1
                     if _stmt_heap.work >= _stmt_heap._poll_at:
                         _stmt_heap.collect()
             try:
-                local_t2p_l15533_24dfd0a6b7_3 = 0
+                local_t2p_l30869_9a2f75fe03_3 = 0
             finally:
                 if _stmt_heap.tables:
                     _stmt_heap.work += 1
@@ -29,7 +29,7 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
             try:
                 while True:
                     try:
-                        value_5 = local_t2p_l15533_24dfd0a6b7_3
+                        value_5 = local_t2p_l30869_9a2f75fe03_3
                         value_6 = value_5 < 16
                         value_7 = value_6
                     finally:
@@ -41,9 +41,9 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                         break
                     try:
                         try:
-                            value_8 = local_t2p_l15530_b9b084dce0_0.get()
-                            value_9 = local_t2p_l15531_478984efca_1.get()
-                            value_10 = local_t2p_l15533_24dfd0a6b7_3
+                            value_8 = local_t2p_l30866_1366c1a9e8_0.get()
+                            value_9 = local_t2p_l30867_09c6d95955_1.get()
+                            value_10 = local_t2p_l30869_9a2f75fe03_3
                             value_11 = value_9 + value_10
                             value_12 = int(value_11) & ((1 << 64) - 1)
                             if value_12 < 0 or value_12 >= len(value_8.cells):
@@ -51,7 +51,7 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                             value_13 = value_8.cells[value_12].get()
                             value_14 = value_13
                             value_15 = int(value_14) & ((1 << 64) - 1)
-                            local_t2p_l15534_0d3c7474b2_15 = value_15
+                            local_t2p_l30870_0e5097570c_15 = value_15
                         finally:
                             if _stmt_heap.tables:
                                 _stmt_heap.work += 1
@@ -59,16 +59,16 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                     _stmt_heap.collect()
                         _stmt_stack.append([])
                         try:
-                            value_17 = local_t2p_l15533_24dfd0a6b7_3
+                            value_17 = local_t2p_l30869_9a2f75fe03_3
                             value_18 = value_17 == 6
                             if value_18:
                                 try:
-                                    value_19 = local_t2p_l15534_0d3c7474b2_15
+                                    value_19 = local_t2p_l30870_0e5097570c_15
                                     value_20 = value_19 & 15
                                     value_21 = int(value_20) & ((1 << 64) - 1)
                                     value_22 = value_21 | 64
                                     value_23 = int(value_22) & ((1 << 64) - 1)
-                                    local_t2p_l15534_0d3c7474b2_15 = value_23
+                                    local_t2p_l30870_0e5097570c_15 = value_23
                                 finally:
                                     if _stmt_heap.tables:
                                         _stmt_heap.work += 1
@@ -88,16 +88,16 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                     _stmt_heap.collect()
                         _stmt_stack.append([])
                         try:
-                            value_24 = local_t2p_l15533_24dfd0a6b7_3
+                            value_24 = local_t2p_l30869_9a2f75fe03_3
                             value_25 = value_24 == 8
                             if value_25:
                                 try:
-                                    value_26 = local_t2p_l15534_0d3c7474b2_15
+                                    value_26 = local_t2p_l30870_0e5097570c_15
                                     value_27 = value_26 & 63
                                     value_28 = int(value_27) & ((1 << 64) - 1)
                                     value_29 = value_28 | 128
                                     value_30 = int(value_29) & ((1 << 64) - 1)
-                                    local_t2p_l15534_0d3c7474b2_15 = value_30
+                                    local_t2p_l30870_0e5097570c_15 = value_30
                                 finally:
                                     if _stmt_heap.tables:
                                         _stmt_heap.work += 1
@@ -116,8 +116,8 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                 if _stmt_heap.work >= _stmt_heap._poll_at:
                                     _stmt_heap.collect()
                         try:
-                            value_31 = local_t2p_l15532_e35c490109_2
-                            value_32 = local_t2p_l15534_0d3c7474b2_15
+                            value_31 = local_t2p_l30868_a479cbc023_2
+                            value_32 = local_t2p_l30870_0e5097570c_15
                             if 16 == 0:
                                 raise PortableFault(1, "t2p: secure UUID entropy is unavailable")
                             value_33 = abs(value_32) // abs(16)
@@ -128,7 +128,7 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                 raise PortableFault(1, "t2p: secure UUID entropy is unavailable")
                             value_35 = "0123456789abcdef"[value_34]
                             value_36 = value_31 + value_35
-                            value_37 = local_t2p_l15534_0d3c7474b2_15
+                            value_37 = local_t2p_l30870_0e5097570c_15
                             if 16 == 0:
                                 raise PortableFault(1, "t2p: secure UUID entropy is unavailable")
                             value_38 = abs(value_37) // abs(16)
@@ -140,7 +140,7 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                 raise PortableFault(1, "t2p: secure UUID entropy is unavailable")
                             value_41 = "0123456789abcdef"[value_40]
                             value_42 = value_36 + value_41
-                            local_t2p_l15532_e35c490109_2 = value_42
+                            local_t2p_l30868_a479cbc023_2 = value_42
                         finally:
                             if _stmt_heap.tables:
                                 _stmt_heap.work += 1
@@ -148,13 +148,13 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                     _stmt_heap.collect()
                         _stmt_stack.append([])
                         try:
-                            value_43 = local_t2p_l15533_24dfd0a6b7_3
+                            value_43 = local_t2p_l30869_9a2f75fe03_3
                             value_44 = value_43 == 3
                             if value_44:
                                 try:
-                                    value_45 = local_t2p_l15532_e35c490109_2
+                                    value_45 = local_t2p_l30868_a479cbc023_2
                                     value_46 = value_45 + "-"
-                                    local_t2p_l15532_e35c490109_2 = value_46
+                                    local_t2p_l30868_a479cbc023_2 = value_46
                                 finally:
                                     if _stmt_heap.tables:
                                         _stmt_heap.work += 1
@@ -174,13 +174,13 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                     _stmt_heap.collect()
                         _stmt_stack.append([])
                         try:
-                            value_47 = local_t2p_l15533_24dfd0a6b7_3
+                            value_47 = local_t2p_l30869_9a2f75fe03_3
                             value_48 = value_47 == 5
                             if value_48:
                                 try:
-                                    value_49 = local_t2p_l15532_e35c490109_2
+                                    value_49 = local_t2p_l30868_a479cbc023_2
                                     value_50 = value_49 + "-"
-                                    local_t2p_l15532_e35c490109_2 = value_50
+                                    local_t2p_l30868_a479cbc023_2 = value_50
                                 finally:
                                     if _stmt_heap.tables:
                                         _stmt_heap.work += 1
@@ -200,13 +200,13 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                     _stmt_heap.collect()
                         _stmt_stack.append([])
                         try:
-                            value_51 = local_t2p_l15533_24dfd0a6b7_3
+                            value_51 = local_t2p_l30869_9a2f75fe03_3
                             value_52 = value_51 == 7
                             if value_52:
                                 try:
-                                    value_53 = local_t2p_l15532_e35c490109_2
+                                    value_53 = local_t2p_l30868_a479cbc023_2
                                     value_54 = value_53 + "-"
-                                    local_t2p_l15532_e35c490109_2 = value_54
+                                    local_t2p_l30868_a479cbc023_2 = value_54
                                 finally:
                                     if _stmt_heap.tables:
                                         _stmt_heap.work += 1
@@ -226,13 +226,13 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                     _stmt_heap.collect()
                         _stmt_stack.append([])
                         try:
-                            value_55 = local_t2p_l15533_24dfd0a6b7_3
+                            value_55 = local_t2p_l30869_9a2f75fe03_3
                             value_56 = value_55 == 9
                             if value_56:
                                 try:
-                                    value_57 = local_t2p_l15532_e35c490109_2
+                                    value_57 = local_t2p_l30868_a479cbc023_2
                                     value_58 = value_57 + "-"
-                                    local_t2p_l15532_e35c490109_2 = value_58
+                                    local_t2p_l30868_a479cbc023_2 = value_58
                                 finally:
                                     if _stmt_heap.tables:
                                         _stmt_heap.work += 1
@@ -251,10 +251,10 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                                 if _stmt_heap.work >= _stmt_heap._poll_at:
                                     _stmt_heap.collect()
                         try:
-                            value_59 = local_t2p_l15533_24dfd0a6b7_3
+                            value_59 = local_t2p_l30869_9a2f75fe03_3
                             value_60 = value_59 + 1
                             value_61 = int(value_60) & ((1 << 64) - 1)
-                            local_t2p_l15533_24dfd0a6b7_3 = value_61
+                            local_t2p_l30869_9a2f75fe03_3 = value_61
                         finally:
                             if _stmt_heap.tables:
                                 _stmt_heap.work += 1
@@ -281,7 +281,7 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
                     if _stmt_heap.work >= _stmt_heap._poll_at:
                         _stmt_heap.collect()
             try:
-                value_62 = local_t2p_l15532_e35c490109_2
+                value_62 = local_t2p_l30868_a479cbc023_2
                 return value_62
             finally:
                 if _stmt_heap.tables:
@@ -292,15 +292,15 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4_for_c6382c26de(state, local_t2p_l155
         except _Return as returned:
             return returned.value
 
-def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4____a9f50362cb(state, local_t2p_l15535_922e295f39_0) -> str:
+def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4____a9f50362cb(state, local_t2p_l30871_c663dd804e_0) -> str:
     "Generated function: fn_t2p_rt_portable_uuid_v4___t2_uuid_v4____a9f50362cb"
-    with state._heap.frame(state, (local_t2p_l15535_922e295f39_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l30871_c663dd804e_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_2 = local_t2p_l15535_922e295f39_0.get()
+                value_2 = local_t2p_l30871_c663dd804e_0.get()
                 if value_2:
                     _stmt_stack.append([])
                     try:
@@ -358,8 +358,8 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4____a9f50362cb(state, local_t2p_l1553
                             if len(value_10) != 2048:
                                 raise PortableFault(1, "t2p: secure UUID entropy is unavailable")
                             value_11 = _roots.keep(_Vector([_Cell(item) for item in value_10], len(value_10)))
-                            local_t2p_l15536_6fc5aa0cf4_11 = value_11
-                            _roots.scopes[-1].append(local_t2p_l15536_6fc5aa0cf4_11)
+                            local_t2p_l30872_38d6e1f2c3_11 = value_11
+                            _roots.scopes[-1].append(local_t2p_l30872_38d6e1f2c3_11)
                         except (_Return, _Thrown) as _stmt_error:
                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                 _stmt_stack[-2].append(_stmt_error.value)
@@ -371,7 +371,7 @@ def fn_t2p_rt_portable_uuid_v4___t2_uuid_v4____a9f50362cb(state, local_t2p_l1553
                                 if _stmt_heap.work >= _stmt_heap._poll_at:
                                     _stmt_heap.collect()
                         try:
-                            value_13 = local_t2p_l15536_6fc5aa0cf4_11
+                            value_13 = local_t2p_l30872_38d6e1f2c3_11
                             state.global_t2p_rt_portable_uuid_v4___uuid_pool____49f68b91e6.value = value_13
                         finally:
                             if _stmt_heap.tables:
