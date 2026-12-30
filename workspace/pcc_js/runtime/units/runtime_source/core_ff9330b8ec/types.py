@@ -1,0 +1,750 @@
+# Generated Python functions and control flow; no executable IR payload.
+import math
+import struct
+import sys
+
+from pcc_js.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from pcc_js.runtime import _values as _storage
+class Type_t2p_rt_core_ts_JsSymbol_1741____ecd8128d9b(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a7353796d626f6c5f31373431"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_hasDescription_7f72b7d203(self):
+        return self._cell(0)
+
+    @property
+    def _slot_description_c9046f7a37(self):
+        return self._cell(1)
+
+    @property
+    def _slot_bucketHash_52b679c3f7(self):
+        return self._cell(2)
+
+    @property
+    def _slot_registered_b1a9e56110(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_JsExecutionScope_2225____50b3a3d4d3(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a73457865637574696f6e53636f70655f32323235"
+    __slots__ = ()
+
+    def __init__(self, field0):
+        self._fields = [field0]
+        self._addressed = 0
+
+    @property
+    def _slot_invoke_e77f5b9f69(self):
+        return self._cell(0)
+
+class Type_t2p_rt_core_ts_JsObject_4204____f52372a0dc(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a734f626a6563745f34323034"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4, field5, field6, field7, field8, field9, field10, field11, field12):
+        self._fields = [field0, field1, field2, field3, field4, field5, field6, field7, field8, field9, field10, field11, field12]
+        self._addressed = 0
+
+    @property
+    def _slot_proto_1cafa6d851(self):
+        return self._cell(0)
+
+    @property
+    def _slot_prototypeBoundary_839cc0b83d(self):
+        return self._cell(1)
+
+    @property
+    def _slot_constructBoundary_e57af7c192(self):
+        return self._cell(2)
+
+    @property
+    def _slot_props_b264807709(self):
+        return self._cell(3)
+
+    @property
+    def _slot_propertyIndex_f607f04372(self):
+        return self._cell(4)
+
+    @property
+    def _slot_internal_3bed2cb3a3(self):
+        return self._cell(5)
+
+    @property
+    def _slot_speciesGetter_5c04b962e2(self):
+        return self._cell(6)
+
+    @property
+    def _slot_builtinTag_a4d5228a12(self):
+        return self._cell(7)
+
+    @property
+    def _slot_extensible_7321eae954(self):
+        return self._cell(8)
+
+    @property
+    def _slot_uncloneable_868eba07fa(self):
+        return self._cell(9)
+
+    @property
+    def _slot_propertyBoundary_36349da95f(self):
+        return self._cell(10)
+
+    @property
+    def _slot_unprovedProperties_3bca1bc251(self):
+        return self._cell(11)
+
+    @property
+    def _slot_boundarySymbolKeys_8f58f5ffbd(self):
+        return self._cell(12)
+
+class Type_t2p_rt_core_ts_Property_4945____ae6f241bd2(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s50726f70657274795f34393435"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4, field5, field6, field7, field8):
+        self._fields = [field0, field1, field2, field3, field4, field5, field6, field7, field8]
+        self._addressed = 0
+
+    @property
+    def _slot_key_2c70e12b7a(self):
+        return self._cell(0)
+
+    @property
+    def _slot_value_cd42404d52(self):
+        return self._cell(1)
+
+    @property
+    def _slot_getter_d665a09c95(self):
+        return self._cell(2)
+
+    @property
+    def _slot_setter_bab6f4cdfe(self):
+        return self._cell(3)
+
+    @property
+    def _slot_accessor_4fc565ab79(self):
+        return self._cell(4)
+
+    @property
+    def _slot_enumerable_b485d78759(self):
+        return self._cell(5)
+
+    @property
+    def _slot_writable_6ebd0a2e7f(self):
+        return self._cell(6)
+
+    @property
+    def _slot_configurable_b5d6a27b2b(self):
+        return self._cell(7)
+
+    @property
+    def _slot_unimplemented_05aca9d6bb(self):
+        return self._cell(8)
+
+class Type_t2p_rt_core_ts_JsByteStore_8662____5ac272ac78(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a734279746553746f72655f38363632"
+    __slots__ = ()
+
+    def __init__(self, field0, field1):
+        self._fields = [field0, field1]
+        self._addressed = 0
+
+    @property
+    def _slot_bytes_277089d91c(self):
+        return self._cell(0)
+
+    @property
+    def _slot_buffer_d0ca8c2ac0(self):
+        return self._cell(1)
+
+class Type_t2p_rt_core_ts_JsByteView_8919____196a069bb7(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a7342797465566965775f38393139"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_store_824d80d719(self):
+        return self._cell(0)
+
+    @property
+    def _slot_offset_c1d60fe581(self):
+        return self._cell(1)
+
+    @property
+    def _slot_length_0f82aca66a(self):
+        return self._cell(2)
+
+    @property
+    def _slot_format_e904c9ccfa(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_JsArrayShape_9200____337aa4a3ba(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a73417272617953686170655f39323030"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4):
+        self._fields = [field0, field1, field2, field3, field4]
+        self._addressed = 0
+
+    @property
+    def _slot_length_0f82aca66a(self):
+        return self._cell(0)
+
+    @property
+    def _slot_packed_88cb8a087b(self):
+        return self._cell(1)
+
+    @property
+    def _slot_frozen_ffb304816a(self):
+        return self._cell(2)
+
+    @property
+    def _slot_sealed_c9d0036bed(self):
+        return self._cell(3)
+
+    @property
+    def _slot_lengthWritable_55b3334cb0(self):
+        return self._cell(4)
+
+class Type_t2p_rt_core_ts_JsDateState_9325____f45c417a22(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a734461746553746174655f39333235"
+    __slots__ = ()
+
+    def __init__(self, field0):
+        self._fields = [field0]
+        self._addressed = 0
+
+    @property
+    def _slot_time_336074805f(self):
+        return self._cell(0)
+
+class Type_t2p_rt_core_ts_JsProxyState_9371____cfcf1aebdf(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a7350726f787953746174655f39333731"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4):
+        self._fields = [field0, field1, field2, field3, field4]
+        self._addressed = 0
+
+    @property
+    def _slot_target_34a04005bc(self):
+        return self._cell(0)
+
+    @property
+    def _slot_handler_3128389bb1(self):
+        return self._cell(1)
+
+    @property
+    def _slot_active_9687961165(self):
+        return self._cell(2)
+
+    @property
+    def _slot_callable_c15849ab11(self):
+        return self._cell(3)
+
+    @property
+    def _slot_constructible_6c7ee916d3(self):
+        return self._cell(4)
+
+class Type_t2p_rt_core_ts_JsNamespaceBinding_9602___3f12e36ee5(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a734e616d65737061636542696e64696e675f39363032"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2):
+        self._fields = [field0, field1, field2]
+        self._addressed = 0
+
+    @property
+    def _slot_key_2c70e12b7a(self):
+        return self._cell(0)
+
+    @property
+    def _slot_read_3316348dba(self):
+        return self._cell(1)
+
+    @property
+    def _slot_initialized_19559f1ac8(self):
+        return self._cell(2)
+
+class Type_t2p_rt_core_ts_JsArgumentAlias_9708____6b0e1dd7ec(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a73417267756d656e74416c6961735f39373038"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_key_2c70e12b7a(self):
+        return self._cell(0)
+
+    @property
+    def _slot_read_3316348dba(self):
+        return self._cell(1)
+
+    @property
+    def _slot_write_10fd874b68(self):
+        return self._cell(2)
+
+    @property
+    def _slot_active_9687961165(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_JsPromise_10015____719ca58848(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a7350726f6d6973655f3130303135"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4, field5):
+        self._fields = [field0, field1, field2, field3, field4, field5]
+        self._addressed = 0
+
+    @property
+    def _slot_status_073c1634c4(self):
+        return self._cell(0)
+
+    @property
+    def _slot_value_cd42404d52(self):
+        return self._cell(1)
+
+    @property
+    def _slot_fulfilled_6030ced8c6(self):
+        return self._cell(2)
+
+    @property
+    def _slot_rejected_20cd938a2e(self):
+        return self._cell(3)
+
+    @property
+    def _slot_handled_4e724e52bb(self):
+        return self._cell(4)
+
+    @property
+    def _slot_rejectionIndex_1ce844b66e(self):
+        return self._cell(5)
+
+class Type_t2p_rt_core_ts_JsIteration_10317____3603b642a6(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a73497465726174696f6e5f3130333137"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_source_41cf6794ba(self):
+        return self._cell(0)
+
+    @property
+    def _slot_next_c6c1c9a9c8(self):
+        return self._cell(1)
+
+    @property
+    def _slot_current_97b0560280(self):
+        return self._cell(2)
+
+    @property
+    def _slot_done_a4c3ed04a9(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_JsBuiltinIteration_10420__18922dac19(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a734275696c74696e497465726174696f6e5f3130343230"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_source_41cf6794ba(self):
+        return self._cell(0)
+
+    @property
+    def _slot_index_1bc04b5291(self):
+        return self._cell(1)
+
+    @property
+    def _slot_mode_e642b12901(self):
+        return self._cell(2)
+
+    @property
+    def _slot_done_a4c3ed04a9(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_JsEnumeration_10607____bd8a332d70(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a73456e756d65726174696f6e5f3130363037"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_source_41cf6794ba(self):
+        return self._cell(0)
+
+    @property
+    def _slot_keys_48a53f0774(self):
+        return self._cell(1)
+
+    @property
+    def _slot_position_5a45245950(self):
+        return self._cell(2)
+
+    @property
+    def _slot_current_97b0560280(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_JsDestructure_13396____e036c8a757(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a7344657374727563747572655f3133333936"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_iterator_ef9baedff2(self):
+        return self._cell(0)
+
+    @property
+    def _slot_cursor_46a4eebd20(self):
+        return self._cell(1)
+
+    @property
+    def _slot_position_5a45245950(self):
+        return self._cell(2)
+
+    @property
+    def _slot_done_a4c3ed04a9(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_RegExpProgram_13703____498ad43f7a(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s52656745787050726f6772616d5f3133373033"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4, field5):
+        self._fields = [field0, field1, field2, field3, field4, field5]
+        self._addressed = 0
+
+    @property
+    def _slot_code_5694d08a2e(self):
+        return self._cell(0)
+
+    @property
+    def _slot_slots_3b478a0a3f(self):
+        return self._cell(1)
+
+    @property
+    def _slot_registers_58e59b575b(self):
+        return self._cell(2)
+
+    @property
+    def _slot_unicode_2fcf76a4c3(self):
+        return self._cell(3)
+
+    @property
+    def _slot_ignoreCase_d2f0185bff(self):
+        return self._cell(4)
+
+    @property
+    def _slot_names_aeb2405681(self):
+        return self._cell(5)
+
+class Type_t2p_rt_core_ts_Entries_14078____93d06fd756(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s456e74726965735f3134303738"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_keys_48a53f0774(self):
+        return self._cell(0)
+
+    @property
+    def _slot_values_89445ea08b(self):
+        return self._cell(1)
+
+    @property
+    def _slot_live_247610f4de(self):
+        return self._cell(2)
+
+    @property
+    def _slot_size_ccdcbe846f(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_JsNameIndex_19541____6b4a0e0050(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a734e616d65496e6465785f3139353431"
+    __slots__ = ()
+
+    def __init__(self, field0, field1):
+        self._fields = [field0, field1]
+        self._addressed = 0
+
+    @property
+    def _slot_names_aeb2405681(self):
+        return self._cell(0)
+
+    @property
+    def _slot_buckets_4985c9d4a6(self):
+        return self._cell(1)
+
+class Type_t2p_rt_core_ts_CompiledFunctionBody_7474_3fec393395(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s436f6d70696c656446756e6374696f6e426f64795f3734373439"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_parameters_f528212a49(self):
+        return self._cell(0)
+
+    @property
+    def _slot_body_230d8358dc(self):
+        return self._cell(1)
+
+    @property
+    def _slot_implementation_da31012c40(self):
+        return self._cell(2)
+
+    @property
+    def _slot_strict_3a3127f5ea(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_SourceCallFrame_105000____bffe435ad8(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s536f7572636543616c6c4672616d655f313035303030"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2):
+        self._fields = [field0, field1, field2]
+        self._addressed = 0
+
+    @property
+    def _slot_callee_92ca4c0ced(self):
+        return self._cell(0)
+
+    @property
+    def _slot_name_82a3537ff0(self):
+        return self._cell(1)
+
+    @property
+    def _slot_constructing_51c0ae2f39(self):
+        return self._cell(2)
+
+class Type_t2p_rt_core_ts_CapturedFrame_105083____3a423fe0d2(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s43617074757265644672616d655f313035303833"
+    __slots__ = ()
+
+    def __init__(self, field0, field1):
+        self._fields = [field0, field1]
+        self._addressed = 0
+
+    @property
+    def _slot_name_82a3537ff0(self):
+        return self._cell(0)
+
+    @property
+    def _slot_constructing_51c0ae2f39(self):
+        return self._cell(1)
+
+class Type_t2p_rt_core_ts_ErrorStackSlot_105194____15ea6e2a21(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4572726f72537461636b536c6f745f313035313934"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3):
+        self._fields = [field0, field1, field2, field3]
+        self._addressed = 0
+
+    @property
+    def _slot_pending_62a2fed3d6(self):
+        return self._cell(0)
+
+    @property
+    def _slot_value_cd42404d52(self):
+        return self._cell(1)
+
+    @property
+    def _slot_owner_4c1029697e(self):
+        return self._cell(2)
+
+    @property
+    def _slot_frames_594cfd2607(self):
+        return self._cell(3)
+
+class Type_t2p_rt_core_ts_SymbolRegistryEntry_11545_4963dfbad3(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s53796d626f6c5265676973747279456e7472795f313135343537"
+    __slots__ = ()
+
+    def __init__(self, field0, field1):
+        self._fields = [field0, field1]
+        self._addressed = 0
+
+    @property
+    def _slot_key_2c70e12b7a(self):
+        return self._cell(0)
+
+    @property
+    def _slot_value_cd42404d52(self):
+        return self._cell(1)
+
+class Type_t2p_rt_core_ts_RegExpHooks_162714____ad1469aedc(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s526567457870486f6f6b735f313632373134"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4, field5):
+        self._fields = [field0, field1, field2, field3, field4, field5]
+        self._addressed = 0
+
+    @property
+    def _slot_make_d05aa2a15f(self):
+        return self._cell(0)
+
+    @property
+    def _slot_match_4945a70fa7(self):
+        return self._cell(1)
+
+    @property
+    def _slot_matchAll_82d3031153(self):
+        return self._cell(2)
+
+    @property
+    def _slot_search_2419329067(self):
+        return self._cell(3)
+
+    @property
+    def _slot_replace_7ab3778776(self):
+        return self._cell(4)
+
+    @property
+    def _slot_split_ad1a64057f(self):
+        return self._cell(5)
+
+class Type_t2p_rt_core_ts_SortState_213622____071275783a(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s536f727453746174655f323133363232"
+    __slots__ = ()
+
+    def __init__(self, field0, field1, field2, field3, field4, field5, field6, field7):
+        self._fields = [field0, field1, field2, field3, field4, field5, field6, field7]
+        self._addressed = 0
+
+    @property
+    def _slot_work_00e13ed7af(self):
+        return self._cell(0)
+
+    @property
+    def _slot_comparefn_b8a03b26d5(self):
+        return self._cell(1)
+
+    @property
+    def _slot_length_0f82aca66a(self):
+        return self._cell(2)
+
+    @property
+    def _slot_base_cae662172f(self):
+        return self._cell(3)
+
+    @property
+    def _slot_runLength_54e3f779f1(self):
+        return self._cell(4)
+
+    @property
+    def _slot_power_07d715edb6(self):
+        return self._cell(5)
+
+    @property
+    def _slot_size_ccdcbe846f(self):
+        return self._cell(6)
+
+    @property
+    def _slot_minGallop_abf3f7564c(self):
+        return self._cell(7)
+
+class Type_t2p_rt_core_ts_ProxyRevocation_262223____79ba2195c5(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s50726f78795265766f636174696f6e5f323632323233"
+    __slots__ = ()
+
+    def __init__(self, field0):
+        self._fields = [field0]
+        self._addressed = 0
+
+    @property
+    def _slot_proxy_1241936d4d(self):
+        return self._cell(0)
+
+class Type_t2p_rt_core_ts_JsWeakStorage_288840____e55a3b9410(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4a735765616b53746f726167655f323838383430"
+    __slots__ = ()
+
+    def __init__(self, field0, field1):
+        self._fields = [field0, field1]
+        self._addressed = 0
+
+    @property
+    def _slot_objects_e4cd302972(self):
+        return self._cell(0)
+
+    @property
+    def _slot_symbols_1ea50a8caf(self):
+        return self._cell(1)
+
+class Type_t2p_rt_core_ts_NullishKeyLabel_352958____685cba1508(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s4e756c6c6973684b65794c6162656c5f333532393538"
+    __slots__ = ()
+
+    def __init__(self, field0, field1):
+        self._fields = [field0, field1]
+        self._addressed = 0
+
+    @property
+    def _slot_rendered_69d0044d65(self):
+        return self._cell(0)
+
+    @property
+    def _slot_text_982d9e3eb9(self):
+        return self._cell(1)
+
+class Type_t2p_rt_core_ts_ExtendedNumber_378423____0e3bacee86(_RecordFields):
+    "Source record: t2p_u7432705f72745f636f72655f7473_s457874656e6465644e756d6265725f333738343233"
+    __slots__ = ()
+
+    def __init__(self, field0, field1):
+        self._fields = [field0, field1]
+        self._addressed = 0
+
+    @property
+    def _slot_hi_8f43434664(self):
+        return self._cell(0)
+
+    @property
+    def _slot_lo_9294ab3803(self):
+        return self._cell(1)
+
+class Type_t2p_rt_core_ts_JsValue_977____173020b428(_FlatEnum):
+    "Source enumeration: t2p_u7432705f72745f636f72655f7473_s4a7356616c75655f393737"
+    __slots__ = ()
+Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0 = Type_t2p_rt_core_ts_JsValue_977____173020b428(0, ())
+Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_1 = Type_t2p_rt_core_ts_JsValue_977____173020b428(1, ())
+
+class Type_t2p_rt_core_ts_JsErrorFactory_3664____61bd438cdc(_FlatEnum):
+    "Source enumeration: t2p_u7432705f72745f636f72655f7473_s4a734572726f72466163746f72795f33363634"
+    __slots__ = ()
+Type_t2p_rt_core_ts_JsErrorFactory_3664____61bd438cdc._empty_0 = Type_t2p_rt_core_ts_JsErrorFactory_3664____61bd438cdc(0, ())
+
+class Type_t2p_rt_core_ts_PropertyIndex_4549____53cb4a73b9(_FlatEnum):
+    "Source enumeration: t2p_u7432705f72745f636f72655f7473_s50726f7065727479496e6465785f34353439"
+    __slots__ = ()
+Type_t2p_rt_core_ts_PropertyIndex_4549____53cb4a73b9._empty_0 = Type_t2p_rt_core_ts_PropertyIndex_4549____53cb4a73b9(0, ())
+
+class Type_t2p_rt_core_ts_Internal_5158____8f4e858e5d(_FlatEnum):
+    "Source enumeration: t2p_u7432705f72745f636f72655f7473_s496e7465726e616c5f35313538"
+    __slots__ = ()

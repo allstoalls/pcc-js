@@ -14,6 +14,15 @@ assert numberRadixText(0.125, 2) == "0.001"
 assert utf16Length("A😀Z") == 4
 ```
 
+## Workspace renderer
+
+The [workspace profile](workspace/profile.json) supplies `pcc_js.runtime`
+for the [Harness workspace](https://github.com/allstoalls/harness/tree/main/workspace).
+It provides JavaScript values, prototype operations and the shared execution context.
+The workspace and welcome renderer use separate import roots. Keep the sibling
+checkouts together and run `python3.15 -I tools/run_workspace.py --verify`
+from Harness to check the complete set of package hashes and ABI identifiers.
+
 ## Runtime and tests
 
 The `pcc_js.runtime` subpackage contains Python modules for the
