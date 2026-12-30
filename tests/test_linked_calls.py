@@ -8,6 +8,30 @@ from pcc_js.linked import linked_calls
 
 
 class LinkedScope(unittest.TestCase):
+    def test_function_and_array_roundtrip_with_unicode(self):
+        with linked_calls(entry_mode=True) as calls:
+            events = []
+
+            def echo(value):
+                events.append(calls.core('jsToString', value))
+                return value
+
+            fn = calls.callback('echo', 1, echo)
+            service = calls.object(echo=fn)
+            item = calls.core('jsString', '一🐳')
+            vector = calls.array([item])
+            first = calls.core('jsGet', vector, '0')
+            result = calls.core('jsCallMethod', service, 'echo', calls.arguments([first]))
+            self.assertEqual(calls.core('jsToString', result), '一🐳')
+            self.assertEqual(events, ['一🐳'])
+            handle = calls.handle(lambda: 7)
+            self.assertIs(handle.clone(), handle)
+            self.assertEqual(handle.invoke(), 7)
+            with self.assertRaises(TypeError):
+                calls.callback('invalid', -1, echo)
+        with self.assertRaisesRegex(ValueError, 'closed'):
+            handle.invoke()
+
     def test_receiver_selection_and_retirement(self):
         with linked_calls() as calls:
             value = calls.object(flag=calls.core('jsBoolean', True))

@@ -65,12 +65,44 @@ class LinkedCalls:
     def core(self, name, *values):
         return self.call('pcc_js.runtime', 'runtime/js/core.ts', name, *values)
 
+    def arguments(self, values):
+        """Build a live reference to a vector of JavaScript values."""
+        from .runtime._support import _Cell, _Vector
+        self.state._require_open()
+        items = [_Cell(value) for value in values]
+        return _Cell(_Vector(items, len(items)))
+
     def invoke(self, package, source, name, *values, role=None):
         """Invoke a capture-free declaration with the original arguments vector."""
-        from .runtime._support import _Cell, _Vector
         empty = self.core('jsUndefined')
-        arguments = _Cell(_Vector([_Cell(item) for item in values], len(values)))
-        return self.call(package, source, name, empty, arguments, empty, *values, role=role)
+        return self.call(package, source, name, empty, self.arguments(values), empty, *values, role=role)
+
+    def handle(self, action):
+        """Keep a native callable alive for this context. Clones retain its identity."""
+        from .runtime._support import _Function
+        self.state._require_open()
+        if not callable(action):
+            raise TypeError('Expected a host callback')
+
+        def invoke(*args):
+            self.state._require_open()
+            return action(*args)
+
+        handle = _Function(id(invoke), invoke, lambda: handle, id(invoke))
+        return self._roots.keep(handle)
+
+    def callback(self, name, arity, action):
+        """Wrap a receiver-independent host callback as a JavaScript function."""
+        if not callable(action) or type(arity) is not int or arity < 0:
+            raise TypeError('Expected a host callback and a nonnegative arity')
+
+        def invoke(_receiver, arguments):
+            return action(*(cell.get() for cell in arguments.get().cells))
+
+        return self.core('jsFunctionWithArity', name, float(arity), self.handle(invoke))
+
+    def array(self, values):
+        return self.core('jsArrayNew', self.arguments(values))
 
     def object(self, **properties):
         result = self.core('jsObjectNew')
@@ -80,12 +112,12 @@ class LinkedCalls:
 
 
 @contextmanager
-def linked_calls():
+def linked_calls(*, entry_mode=False):
     """Own a fresh runtime and dispose its roots on every exit path."""
     from .runtime import Program
     from .runtime._support import _Context
     with ExitStack() as stack:
-        state = _Context()
+        state = _Context(entry_mode=entry_mode)
         stack.callback(state.close)
         Program(state)
         roots = stack.enter_context(state._heap.frame(state, ()))
