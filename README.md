@@ -23,6 +23,19 @@ The workspace and welcome renderer use separate import roots. Keep the sibling
 checkouts together and run `python3.15 -I tools/run_workspace.py --verify`
 from Harness to check the complete set of package hashes and ABI identifiers.
 
+For the registered-root runtime a parent can use `pcc_js.linked.linked_calls`
+to share one context across original module declarations. A lookup requires
+a unique source declaration in both the linked package and its source map.
+Pass a role when a file occurs in multiple realms. Values belong to that scope.
+
+```python
+from pcc_js.linked import linked_calls
+
+with linked_calls() as js:
+    data = js.object(active=js.core('jsBoolean', True))
+    assert js.core('jsTruthy', js.core('jsGet', data, 'active'))
+```
+
 ## Runtime and tests
 
 The `pcc_js.runtime` subpackage contains Python modules for the
